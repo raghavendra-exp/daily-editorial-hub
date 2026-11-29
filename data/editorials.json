@@ -1,7 +1,279 @@
 {
-  "last_updated": "2026-11-28 08:44:43 UTC",
-  "total_articles": 1342,
+  "last_updated": "2026-11-29 08:26:59 UTC",
+  "total_articles": 1345,
   "articles": [
+    {
+      "id": "livemint-rbi-mpc-meeting-why-a-calibrated-approach-to-tightening-is-th",
+      "title": "RBI MPC meeting: why a calibrated approach to tightening is the best bet",
+      "source": "LiveMint",
+      "source_type": "Newspaper Editorial",
+      "icon": "📊",
+      "category": "Economy & Banking",
+      "date": "2026-11-29",
+      "url": "https://www.livemint.com/opinion/rbi-repo-rate-hike-inflation-outlook-december-policy-11795929325960.html",
+      "reading_time": "1 min read",
+      "tone": "Economic / Analytical",
+      "crux": "Inflation pressures necessitate an increase in policy rates by RBI.",
+      "takeaways": [
+        "Inflation pressures necessitate an increase in policy rates by RBI.",
+        "The key question is the pace of rate hikes: is it 25 basis points or 50 bps.",
+        "There are good arguments supporting both sides."
+      ],
+      "dimensions": {
+        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to RBI MPC meeting.",
+        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
+        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
+        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
+      },
+      "way_forward": [
+        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
+        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
+        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
+      ],
+      "vocabulary": [
+        {
+          "word": "Judicious",
+          "pos": "Adjective",
+          "definition": "Having, showing, or done with good judgment or sense",
+          "synonyms": [
+            "prudent",
+            "wise",
+            "discreet"
+          ],
+          "antonyms": [
+            "foolish",
+            "imprudent",
+            "rash"
+          ],
+          "example": "Policymakers must demonstrate judicious interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Substantive",
+          "pos": "Adjective",
+          "definition": "Having a firm basis in reality; meaningful, considerable",
+          "synonyms": [
+            "significant",
+            "meaningful",
+            "tangible"
+          ],
+          "antonyms": [
+            "trivial",
+            "inconsequential"
+          ],
+          "example": "Policymakers must demonstrate substantive interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Equilibrium",
+          "pos": "Noun",
+          "definition": "A state in which opposing forces or influences are balanced",
+          "synonyms": [
+            "balance",
+            "symmetry",
+            "stability"
+          ],
+          "antonyms": [
+            "imbalance",
+            "instability"
+          ],
+          "example": "Policymakers must demonstrate equilibrium interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'RBI MPC meeting', what is the primary meaning of the term 'Judicious'?",
+        "options": [
+          "Having, showing, or done with good judgment or sense",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Judicious' is defined as: Having, showing, or done with good judgment or sense. Synonyms include prudent, wise, discreet."
+      },
+      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'RBI MPC meeting'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
+      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
+      "content": "Inflation pressures necessitate an increase in policy rates by RBI. The key question is the pace of rate hikes: is it 25 basis points or 50 bps? There are good arguments supporting both sides."
+    },
+    {
+      "id": "livemint-necessary-trade-offs-why-india-needs-to-lower-import-tariffs-",
+      "title": "Necessary trade-offs: Why India needs to lower import tariffs to be able to export more",
+      "source": "LiveMint",
+      "source_type": "Newspaper Editorial",
+      "icon": "📊",
+      "category": "Economy & Banking",
+      "date": "2026-11-29",
+      "url": "https://www.livemint.com/opinion/online-views/necessary-trade-offs-why-india-needs-to-lower-import-tariffs-to-be-able-to-export-more-11795888656512.html",
+      "reading_time": "1 min read",
+      "tone": "Economic / Analytical",
+      "crux": "Trade deals help, but closing India’s cost gap with other countries calls for low tariffs on inputs.",
+      "takeaways": [
+        "Trade deals help, but closing India’s cost gap with other countries calls for low tariffs on inputs.",
+        "This is often often met with objections fearing greater import competition for domestic production.",
+        "But in many sectors, cheaper imported inputs make exports more competitive, not less."
+      ],
+      "dimensions": {
+        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to Necessary trade-offs.",
+        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
+        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
+        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
+      },
+      "way_forward": [
+        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
+        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
+        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
+      ],
+      "vocabulary": [
+        {
+          "word": "Bipartisan",
+          "pos": "Adjective",
+          "definition": "Involving agreement or cooperation between opposing political parties",
+          "synonyms": [
+            "two-party",
+            "coalition",
+            "non-partisan"
+          ],
+          "antonyms": [
+            "partisan",
+            "sectarian"
+          ],
+          "example": "Policymakers must demonstrate bipartisan interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Ubiquitous",
+          "pos": "Adjective",
+          "definition": "Present, appearing, or found everywhere",
+          "synonyms": [
+            "omnipresent",
+            "pervasive",
+            "everywhere"
+          ],
+          "antonyms": [
+            "rare",
+            "scarce"
+          ],
+          "example": "Policymakers must demonstrate ubiquitous interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Equitable",
+          "pos": "Adjective",
+          "definition": "Fair, impartial, and just to all parties",
+          "synonyms": [
+            "fair",
+            "just",
+            "unbiased"
+          ],
+          "antonyms": [
+            "unfair",
+            "inequitable",
+            "biased"
+          ],
+          "example": "Policymakers must demonstrate equitable interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Necessary trade-offs', what is the primary meaning of the term 'Bipartisan'?",
+        "options": [
+          "Involving agreement or cooperation between opposing political parties",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Bipartisan' is defined as: Involving agreement or cooperation between opposing political parties. Synonyms include two-party, coalition, non-partisan."
+      },
+      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'Necessary trade-offs'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
+      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
+      "content": "Trade deals help, but closing India’s cost gap with other countries calls for low tariffs on inputs. This is often often met with objections fearing greater import competition for domestic production. But in many sectors, cheaper imported inputs make exports more competitive, not less."
+    },
+    {
+      "id": "livemint-from-boardrooms-to-battlefields-the-rules-are-changing",
+      "title": "From boardrooms to battlefields, the rules are changing",
+      "source": "LiveMint",
+      "source_type": "Newspaper Editorial",
+      "icon": "📊",
+      "category": "Economy & Banking",
+      "date": "2026-11-28",
+      "url": "https://www.livemint.com/opinion/columns/jensen-huang-donald-trump-volodymyr-zelensky-nvidia-tariffs-russia-ukraine-war-11795846120687.html",
+      "reading_time": "1 min read",
+      "tone": "Economic / Analytical",
+      "crux": "Jensen Huang’s reinstatement, Trump’s tariff threats and Ukraine’s drone strikes in Libya show how political influence, economic coercion and shifting battle lines reflect a world in which power is testing established rules.",
+      "takeaways": [
+        "Jensen Huang’s reinstatement, Trump’s tariff threats and Ukraine’s drone strikes in Libya show how political influence, economic coercion and shifting battle lines reflect a world in which power is testing established rules.",
+        "Emphasizes vital strategic considerations regarding From boardrooms to battlefields, the rules are changing.",
+        "Emphasizes vital strategic considerations regarding From boardrooms to battlefields, the rules are changing."
+      ],
+      "dimensions": {
+        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to From boardrooms to battlefields, the rules are changing.",
+        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
+        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
+        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
+      },
+      "way_forward": [
+        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
+        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
+        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
+      ],
+      "vocabulary": [
+        {
+          "word": "Complacency",
+          "pos": "Noun",
+          "definition": "A feeling of smug or uncritical self-satisfaction with current conditions",
+          "synonyms": [
+            "smugness",
+            "self-satisfaction",
+            "inertia"
+          ],
+          "antonyms": [
+            "vigilance",
+            "alertness"
+          ],
+          "example": "Policymakers must demonstrate complacency interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Sovereignty",
+          "pos": "Noun",
+          "definition": "Supreme authority; self-governing authority of a state",
+          "synonyms": [
+            "autonomy",
+            "independence",
+            "self-governance"
+          ],
+          "antonyms": [
+            "dependence",
+            "subjugation"
+          ],
+          "example": "Policymakers must demonstrate sovereignty interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Institutional",
+          "pos": "Adjective",
+          "definition": "Relating to an established organization, law, or custom",
+          "synonyms": [
+            "formal",
+            "established",
+            "systemic"
+          ],
+          "antonyms": [
+            "individual",
+            "informal"
+          ],
+          "example": "Policymakers must demonstrate institutional interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'From boardrooms to battlefields, the rules are changing', what is the primary meaning of the term 'Complacency'?",
+        "options": [
+          "A feeling of smug or uncritical self-satisfaction with current conditions",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Complacency' is defined as: A feeling of smug or uncritical self-satisfaction with current conditions. Synonyms include smugness, self-satisfaction, inertia."
+      },
+      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'From boardrooms to battlefields, the rules are changing'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
+      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
+      "content": "Jensen Huang’s reinstatement, Trump’s tariff threats and Ukraine’s drone strikes in Libya show how political influence, economic coercion and shifting battle lines reflect a world in which power is testing established rules."
+    },
     {
       "id": "the-hindu-fair-play-on-a-hurried-delimitation-of-lok-sabha-constituenc",
       "title": "Fair play: on a hurried delimitation of Lok Sabha constituencies",
