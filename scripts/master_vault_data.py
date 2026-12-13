@@ -2361,7 +2361,7 @@ MASTER_VAULT_SEED = [
     {
         "id": "ca-vault-intl-01",
         "title": "16th BRICS Summit in Kazan, Russia: Historic Expansion Welcomes 5 New Member States",
-        "date": "2025-10-24",
+        "date": "2026-10-24",
         "category": "International & Global Affairs",
         "subcategory": "Multilateral Summits",
         "scope": "World",
@@ -2402,7 +2402,7 @@ MASTER_VAULT_SEED = [
     {
         "id": "ca-vault-intl-02",
         "title": "G20 Rio de Janeiro Summit (Brazil): Global Alliance Against Hunger and Poverty Launched",
-        "date": "2025-11-19",
+        "date": "2026-11-19",
         "category": "International & Global Affairs",
         "subcategory": "Global Summits / G20",
         "scope": "World",

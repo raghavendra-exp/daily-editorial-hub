@@ -62,7 +62,8 @@ const DEFAULT_FEEDS = [
     url: 'https://newsonair.gov.in/category/national/',
     category: 'National Affairs',
     icon: '🎙️',
-    tone: 'Official / Public Broadcaster'
+    tone: 'Official / Public Broadcaster',
+    isHtmlPortal: true
   }
 ];
 
@@ -100,6 +101,7 @@ const VOCAB_DATABASE = {
 const state = {
   articles: [],
   filteredArticles: [],
+  displayLimit: 24,
   availableDates: [],
   selectedDate: null,
   selectedSource: 'all',
@@ -160,6 +162,7 @@ const state = {
   ca: {
     items: [],
     filteredItems: [],
+    displayLimit: 36,
     factCapsules: {},
     activeSubTab: 'vault',
     selectedCategory: 'all',
@@ -559,7 +562,7 @@ async function fetchLiveRSSFeeds() {
   const existingUrls = new Set(state.articles.map(a => a.url).filter(Boolean));
   const newItems = [];
 
-  const promises = allFeeds.map(async (feed) => {
+  const promises = allFeeds.filter(f => !f.isHtmlPortal).map(async (feed) => {
     try {
       const proxyUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feed.url)}`;
       const res = await fetch(proxyUrl);
@@ -660,14 +663,16 @@ function deriveCategory(title, defaultCat) {
 }
 
 function parseItemDate(pubDateStr) {
-  if (!pubDateStr) return new Date().toISOString().split('T')[0];
+  const todayStr = new Date().toISOString().split('T')[0];
+  if (!pubDateStr) return todayStr;
   try {
     const dt = new Date(pubDateStr);
     if (!isNaN(dt.getTime())) {
-      return dt.toISOString().split('T')[0];
+      const parsed = dt.toISOString().split('T')[0];
+      return parsed > todayStr ? todayStr : parsed;
     }
   } catch (e) {}
-  return new Date().toISOString().split('T')[0];
+  return todayStr;
 }
 
 function generateTakeaways(title, content, category, source) {
@@ -885,6 +890,7 @@ function applyFilters() {
   }
 
   state.filteredArticles = filtered;
+  state.displayLimit = 24;
   renderArticles();
   renderStats();
   updateFilterBarUI();
@@ -903,7 +909,10 @@ function renderArticles() {
 
   dom.empty.style.display = 'none';
 
-  list.forEach(article => {
+  const visibleList = list.slice(0, state.displayLimit);
+  const frag = document.createDocumentFragment();
+
+  visibleList.forEach(article => {
     const card = document.createElement('article');
     card.className = 'editorial-card';
     card.setAttribute('data-id', article.id);
@@ -969,7 +978,13 @@ function renderArticles() {
       }
     });
 
-    dom.grid.appendChild(card);
+    frag.appendChild(card);
+  });
+
+  dom.grid.appendChild(frag);
+  appendLoadMoreButton(dom.grid, visibleList.length, list.length, 'Editorials', () => {
+    state.displayLimit += 24;
+    renderArticles();
   });
 }
 
@@ -2675,6 +2690,7 @@ function applyCAFilters() {
   }
 
   state.ca.filteredItems = items;
+  state.ca.displayLimit = 36;
 
   // Update Result Count
   if (dom.caResultsCount) {
@@ -2726,9 +2742,10 @@ function renderCACards() {
   if (dom.caEmptyState) dom.caEmptyState.style.display = 'none';
   dom.caGrid.style.display = 'grid';
 
+  const visibleItems = items.slice(0, state.ca.displayLimit);
   const frag = document.createDocumentFragment();
 
-  items.forEach(item => {
+  visibleItems.forEach(item => {
     const card = document.createElement('article');
     card.className = 'ca-card';
     card.setAttribute('data-cat', item.category);
@@ -2803,6 +2820,10 @@ function renderCACards() {
   });
 
   dom.caGrid.appendChild(frag);
+  appendLoadMoreButton(dom.caGrid, visibleItems.length, items.length, 'Dossiers', () => {
+    state.ca.displayLimit += 36;
+    renderCACards();
+  });
 }
 
 /**
@@ -3338,6 +3359,12 @@ async function syncLiveCAFeeds() {
         localStorage.setItem('ca-live-cache', JSON.stringify(updatedCache.slice(0, 50)));
 
         state.ca.items = [...newDossiers, ...state.ca.items];
+        const totalCount = state.ca.items.length;
+        const vaultCount = state.ca.items.filter(isMasterDossier).length;
+        const dailyCount = totalCount - vaultCount;
+        if (dom.caStatTotal) dom.caStatTotal.textContent = `${totalCount}+`;
+        if (dom.caStatVault) dom.caStatVault.textContent = `${vaultCount} Curated`;
+        if (dom.caStatDaily) dom.caStatDaily.textContent = `${dailyCount} Feeds`;
         applyCAFilters();
         showToast(`Synced ${newDossiers.length} fresh current affairs updates!`);
       } else {
@@ -4166,6 +4193,20 @@ function escapeHtml(str) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#039;');
+}
+
+function appendLoadMoreButton(container, shownCount, totalCount, itemLabel, onLoadMore) {
+  if (!container || totalCount <= shownCount) return;
+  const remaining = totalCount - shownCount;
+  const moreWrap = document.createElement('div');
+  moreWrap.className = 'grid-load-more-wrap';
+  moreWrap.innerHTML = `
+    <button type="button" class="btn btn-outline btn-load-more">
+      Load More ${escapeHtml(itemLabel)} (${shownCount} of ${totalCount} shown • ${remaining} remaining)
+    </button>
+  `;
+  moreWrap.querySelector('button').addEventListener('click', onLoadMore);
+  container.appendChild(moreWrap);
 }
 
 let toastTimeout;

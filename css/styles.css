@@ -4157,6 +4157,19 @@ mark.hl-pink {
   background-color: var(--bg-surface);
 }
 
+.grid-load-more-wrap {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  padding: 1.25rem 0 0.5rem;
+}
+
+.btn-load-more {
+  padding: 0.7rem 1.5rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+}
+
 /* ==========================================================================
    Print / Study Handout Stylesheet
    ========================================================================== */

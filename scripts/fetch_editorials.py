@@ -12,7 +12,7 @@ import re
 import json
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 import html
 
 # Predefined high-frequency editorial & academic vocabulary dictionary
@@ -362,7 +362,8 @@ def fetch_feed(feed_cfg):
 
                 clean_title = re.sub(r'\s*\|\s*(?:Editorial|The Hindu|Opinion|LiveMint).*$', '', title).strip()
 
-                date_formatted = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+                today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+                date_formatted = today_str
                 if pub_date_str:
                     try:
                         clean_dt_str = re.sub(r'\s+[A-Z]{3,4}$', '', pub_date_str.strip())
@@ -374,6 +375,8 @@ def fetch_feed(feed_cfg):
                             date_formatted = dt.strftime("%Y-%m-%d")
                     except Exception:
                         pass
+                if date_formatted > today_str:
+                    date_formatted = today_str
 
                 category = default_cat
                 lower_title = clean_title.lower()
@@ -395,7 +398,7 @@ def fetch_feed(feed_cfg):
                 way_forward = generate_way_forward(clean_title, category)
                 quiz = generate_quiz_question(clean_title, vocab, category)
 
-                slug = re.sub(r'[^a-zA-Z0-9]+', '-', f"{source}-{clean_title}").strip('-').lower()[:70]
+                slug = re.sub(r'[^a-zA-Z0-9]+', '-', f"{source}-{clean_title}").strip('-').lower()[:70].strip('-')
 
                 full_content = desc
                 if len(full_content) < 150:
@@ -450,8 +453,23 @@ def update_dataset():
         except Exception as e:
             print(f"Error reading existing data: {e}")
 
-    # Backfill dimensions, way_forward, and quiz for any existing articles that lack them
+    now_utc = datetime.now(timezone.utc)
+    today_str = now_utc.strftime("%Y-%m-%d")
+    cutoff_str = (now_utc - timedelta(days=90)).strftime("%Y-%m-%d")
+    max_articles = 1000
+
+    cleaned_existing = []
+    existing_ids = set()
+    existing_urls = set()
+
     for art in existing_articles:
+        d = art.get("date", today_str)
+        if d > today_str:
+            d = today_str
+        elif d < cutoff_str:
+            continue
+        art["date"] = d
+
         if "dimensions" not in art:
             art["dimensions"] = generate_analytical_dimensions(art.get("title", ""), art.get("category", "General"))
         if "way_forward" not in art:
@@ -459,25 +477,35 @@ def update_dataset():
         if "quiz" not in art:
             art["quiz"] = generate_quiz_question(art.get("title", ""), art.get("vocabulary", []), art.get("category", "General"))
 
-    existing_ids = {a["id"] for a in existing_articles}
-    existing_urls = {a.get("url") for a in existing_articles if a.get("url")}
+        aid = art.get("id", "").strip("-")
+        art["id"] = aid
+        aurl = (art.get("url") or "").strip().rstrip("/")
+        if aid and aid not in existing_ids and (not aurl or aurl not in existing_urls):
+            cleaned_existing.append(art)
+            existing_ids.add(aid)
+            if aurl:
+                existing_urls.add(aurl)
 
     new_articles = []
-    print(f"Starting resourceful feed fetch at {datetime.now(timezone.utc).isoformat()}...")
+    print(f"Starting resourceful feed fetch at {now_utc.isoformat()}...")
     for cfg in FEED_CONFIGS:
         print(f"Fetching {cfg['source']}...")
         fetched = fetch_feed(cfg)
         count = 0
         for art in fetched:
-            if art["id"] not in existing_ids and art["url"] not in existing_urls:
+            aurl = (art.get("url") or "").strip().rstrip("/")
+            if art["id"] not in existing_ids and (not aurl or aurl not in existing_urls):
                 new_articles.append(art)
                 existing_ids.add(art["id"])
-                existing_urls.add(art["url"])
+                if aurl:
+                    existing_urls.add(aurl)
                 count += 1
         print(f"  -> Added {count} new items from {cfg['source']}")
 
-    all_articles = new_articles + existing_articles
+    all_articles = new_articles + cleaned_existing
     all_articles.sort(key=lambda x: x.get("date", "2000-01-01"), reverse=True)
+    if len(all_articles) > max_articles:
+        all_articles = all_articles[:max_articles]
 
     output = {
         "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),

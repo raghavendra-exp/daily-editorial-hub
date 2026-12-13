@@ -39,6 +39,7 @@ jobs:
         run: |
           python scripts/fetch_editorials.py
           python scripts/fetch_current_affairs.py
+          python scripts/verify_rebuild.py
 
       - name: Commit & Push Updated Dataset
         run: |
@@ -49,6 +50,7 @@ jobs:
             echo "No new updates detected today."
           else
             git commit -m "chore(data): auto-update daily editorials & current affairs [skip ci]"
+            git pull --rebase --autostash origin main || (git rebase --abort && git pull -X ours origin main)
             git push origin main
           fi
 

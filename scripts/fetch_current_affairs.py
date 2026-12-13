@@ -15,6 +15,7 @@ practice MCQs, and maintains the 1-Year Comprehensive Current Affairs Master Vau
 import os
 import re
 import json
+import hashlib
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
@@ -96,12 +97,6 @@ LIVE_CA_FEEDS = [
         "scope": "India"
     },
     {
-        "source": "PIB Prime Minister & Cabinet",
-        "url": "https://pib.gov.in/RssMain.aspx?ModId=3&Lang=1",
-        "default_cat": "Polity & Governance",
-        "scope": "India"
-    },
-    {
         "source": "The Hindu National News",
         "url": "https://www.thehindu.com/news/national/feeder/default.rss",
         "default_cat": "National Affairs & Schemes",
@@ -174,6 +169,21 @@ LIVE_CA_FEEDS = [
         "scope": "World"
     }
 ]
+
+def normalize_url(url: str) -> str:
+    """Normalize an article URL for reliable deduplication."""
+    if not url:
+        return ""
+    return url.strip().rstrip("/")
+
+def make_item_id(prefix: str, date_str: str, title: str, url: str = "") -> str:
+    """Build a collision-free, trailing-hyphen-free item ID supporting Unicode titles."""
+    safe_slug = re.sub(r"[^a-zA-Z0-9]+", "-", (title or "").lower()).strip("-")[:40].strip("-")
+    digest_src = f"{url or ''}|{title or ''}|{date_str}".encode("utf-8", errors="ignore")
+    short_hash = hashlib.md5(digest_src).hexdigest()[:8]
+    if safe_slug:
+        return f"{prefix}-{date_str}-{safe_slug}-{short_hash}"
+    return f"{prefix}-{date_str}-{short_hash}"
 
 def clean_html(text: str) -> str:
     if not text:
@@ -331,6 +341,8 @@ def fetch_rss_feed(feed_cfg: dict) -> list:
                     try:
                         import email.utils
                         p_dt = email.utils.parsedate_to_datetime(pub_str)
+                        if p_dt.tzinfo is not None:
+                            p_dt = p_dt.astimezone(timezone.utc)
                         p_date = p_dt.strftime("%Y-%m-%d")
                         if p_date <= today_str:
                             date_str = p_date
@@ -347,8 +359,7 @@ def fetch_rss_feed(feed_cfg: dict) -> list:
                 prelims = generate_prelims_pointers(title, category, scope)
                 mcq = generate_mcq(title, category)
                 
-                safe_slug = re.sub(r"[^a-zA-Z0-9]+", "-", title.lower()).strip("-")[:45]
-                item_id = f"ca-{date_str}-{safe_slug}"
+                item_id = make_item_id("ca", date_str, title, link)
                 
                 items.append({
                     "id": item_id,
@@ -442,8 +453,7 @@ def fetch_newsonair_news():
                     prelims = generate_prelims_pointers(title, category, scope)
                     mcq = generate_mcq(title, category)
                     
-                    safe_slug = re.sub(r"[^a-zA-Z0-9]+", "-", title.lower()).strip("-")[:45]
-                    item_id = f"ca-air-{date_str}-{safe_slug}"
+                    item_id = make_item_id("ca-air", date_str, title, link)
                     
                     items.append({
                         "id": item_id,
@@ -477,9 +487,11 @@ def update_current_affairs_dataset():
     now_utc = datetime.now(timezone.utc)
     today_str = now_utc.strftime("%Y-%m-%d")
     one_year_ago_str = (now_utc - timedelta(days=365)).strftime("%Y-%m-%d")
+    live_cutoff_str = (now_utc - timedelta(days=60)).strftime("%Y-%m-%d")
+    max_live_items = 1800
 
     print(f"=== Daily Exam Current Affairs Fetcher starting at {now_utc.isoformat()} ===")
-    print(f"Authentic 1-Year Window: {one_year_ago_str} to {today_str}")
+    print(f"Authentic 1-Year Window: {one_year_ago_str} to {today_str} (Live rolling window >= {live_cutoff_str})")
     
     existing_items = []
     if os.path.exists(data_file):
@@ -500,6 +512,7 @@ def update_current_affairs_dataset():
     curated_items = []
     existing_ids = set()
     existing_titles = set()
+    existing_urls = set()
     
     for seed in MASTER_VAULT_SEED:
         v_item = dict(seed)
@@ -508,35 +521,43 @@ def update_current_affairs_dataset():
         existing_ids.add(v_item["id"])
         existing_titles.add(v_item["title"].strip().lower())
         
-    print(f"Master Vault: loaded {len(curated_items)} authoritative dossiers (strictly 2025-2026).")
+    print(f"Master Vault: loaded {len(curated_items)} authoritative dossiers (strictly within 1-year window).")
 
-    # 2. Preserve valid dynamic live feed items from previous crawls
-    preserved_live_count = 0
+    # 2. Preserve valid dynamic live feed items from previous crawls within rolling window
+    preserved_live_items = []
     for item in existing_items:
         # Discard stale vault items from previous runs (superseded by MASTER_VAULT_SEED)
         if item.get("is_vault") or item.get("id", "").startswith("ca-2024-") or item.get("id", "").startswith("ca-vault-"):
             continue
         t_norm = item.get("title", "").strip().lower()
-        if t_norm in vault_titles:
+        if not t_norm or t_norm in vault_titles:
             continue
             
-        # Ensure date is strictly clamped within the 1-year window
+        # Ensure date is strictly clamped within the rolling live window
         d = item.get("date", today_str)
         if d > today_str:
             d = today_str
-        elif d < one_year_ago_str:
+        elif d < live_cutoff_str:
             continue
             
+        u_norm = normalize_url(item.get("url", ""))
+        item_id = item.get("id", "")
+        if not item_id or item_id.endswith("-"):
+            prefix = "ca-air" if "air" in (item.get("source", "").lower()) or item_id.startswith("ca-air-") else "ca"
+            item_id = make_item_id(prefix, d, item.get("title", ""), u_norm)
+            item["id"] = item_id
+
         item["date"] = d
         item["is_vault"] = False
         
-        if item["id"] not in existing_ids and t_norm not in existing_titles:
-            curated_items.append(item)
-            existing_ids.add(item["id"])
+        if item_id not in existing_ids and t_norm not in existing_titles and (not u_norm or u_norm not in existing_urls):
+            preserved_live_items.append(item)
+            existing_ids.add(item_id)
             existing_titles.add(t_norm)
-            preserved_live_count += 1
+            if u_norm:
+                existing_urls.add(u_norm)
             
-    print(f"Preserved {preserved_live_count} dynamic live items within the 1-year window.")
+    print(f"Preserved {len(preserved_live_items)} dynamic live items within the 60-day rolling window.")
     
     # 3. Fetch live daily items from RSS feeds
     new_daily_items = []
@@ -546,10 +567,13 @@ def update_current_affairs_dataset():
         count = 0
         for item in fetched:
             t_norm = item["title"].strip().lower()
-            if item["id"] not in existing_ids and t_norm not in existing_titles:
+            u_norm = normalize_url(item.get("url", ""))
+            if item["id"] not in existing_ids and t_norm not in existing_titles and (not u_norm or u_norm not in existing_urls):
                 new_daily_items.append(item)
                 existing_ids.add(item["id"])
                 existing_titles.add(t_norm)
+                if u_norm:
+                    existing_urls.add(u_norm)
                 count += 1
         print(f"  -> Extracted {count} fresh daily items from {cfg['source']}")
         
@@ -559,15 +583,23 @@ def update_current_affairs_dataset():
     air_count = 0
     for item in air_items:
         t_norm = item["title"].strip().lower()
-        if item["id"] not in existing_ids and t_norm not in existing_titles:
+        u_norm = normalize_url(item.get("url", ""))
+        if item["id"] not in existing_ids and t_norm not in existing_titles and (not u_norm or u_norm not in existing_urls):
             new_daily_items.append(item)
             existing_ids.add(item["id"])
             existing_titles.add(t_norm)
+            if u_norm:
+                existing_urls.add(u_norm)
             air_count += 1
     print(f"  -> Extracted {air_count} fresh items from News On AIR (newsonair.gov.in)")
         
-    # 4. Combine and sort
-    all_items = curated_items + new_daily_items
+    # 4. Combine, cap live stream sustainably, and sort newest-first
+    live_items = new_daily_items + preserved_live_items
+    live_items.sort(key=lambda x: x.get("date", "2000-01-01"), reverse=True)
+    if len(live_items) > max_live_items:
+        live_items = live_items[:max_live_items]
+
+    all_items = curated_items + live_items
     all_items.sort(key=lambda x: x.get("date", "2000-01-01"), reverse=True)
     
     # 4. Save formatted JSON

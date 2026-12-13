@@ -2,14 +2,12 @@
  * Daily Editorial Hub - Service Worker (PWA & Offline Support)
  */
 
-const CACHE_NAME = 'editorial-hub-v3';
+const CACHE_NAME = 'editorial-hub-v4';
 const STATIC_ASSETS = [
   './',
   './index.html',
   './css/styles.css',
   './js/app.js',
-  './data/editorials.json',
-  './data/current_affairs.json',
   './manifest.json'
 ];
 
