@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 10:56:18 UTC",
+  "last_updated": "2026-12-13 10:58:22 UTC",
   "total_records": 1874,
   "categories": [
     "Banking & Finance",
@@ -416,6 +416,47 @@
     ]
   },
   "items": [
+    {
+      "id": "ca-2026-12-13-apni-party-s-altaf-bukhari-says-he-will-74d0de4c",
+      "title": "Apni Party's Altaf Bukhari says he will contest Srinagar Lok Sabha bypoll",
+      "date": "2026-12-13",
+      "category": "Polity & Governance",
+      "subcategory": "Polity & Governance Brief",
+      "scope": "World",
+      "exam_tags": [
+        "UPSC",
+        "State PCS",
+        "Banking",
+        "SSC"
+      ],
+      "summary": "\"The party's parliamentary committee has to approve it, but I have indeed expressed my wish,\" Mr. Bukhari, the founder of the Apni Party, said after a workers' convention at Lasjan in Srinagar",
+      "crux": "Key Exam Focus: \"The party's parliamentary committee has to approve it, but I have indeed expressed my wish,\" Mr. Bukhari, the founder of the Apni Party, said after a workers' convention at Lasjan in Srinagar",
+      "takeaways": [
+        "\"The party's parliamentary committee has to approve it, but I have indeed expressed my wish,\" Mr.",
+        "Bukhari, the founder of the Apni Party, said after a workers' convention at Lasjan in Srinagar",
+        "Exam Relevance: High-priority topic under Polity & Governance for UPSC Prelims and Banking Mains revision."
+      ],
+      "prelims_pointers": {
+        "key_agency": "Supreme Court of India / ECI",
+        "statutory_anchor": "Constitution of India / RP Act 1951",
+        "location": "Global",
+        "facts_to_remember": "Key prelims concept under Polity & Governance: Note associated constitutional articles, nodal ministry, and quantifiable targets."
+      },
+      "mcq": {
+        "question": "With reference to recent developments regarding 'Apni Party's Altaf Bukhari says he will contest Srinagar Lok Sabha bypoll...', consider the following statements: Which is most accurate?",
+        "options": [
+          "It represents an initiative led by the designated nodal agency under Polity & Governance.",
+          "It is restricted entirely to municipal administration without central involvement.",
+          "It supersedes constitutional fundamental rights under all circumstances.",
+          "It has been repealed by the Supreme Court with retrospective effect."
+        ],
+        "answer": 0,
+        "explanation": "Statement A is correct: This recent development falls directly under Polity & Governance and is administered by the respective central or international regulatory bodies."
+      },
+      "source": "The Hindu National News",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/apni-partys-altaf-bukhari-says-he-will-contest-srinagar-lok-sabha-bypoll/article71810481.ece",
+      "is_vault": false
+    },
     {
       "id": "ca-2026-12-13-e1fb1c07",
       "title": "केंद्रीय राज्य मंत्री डॉ. पेम्मासानी चंद्रशेखर ने मेघालय के ईस्ट खासी हिल्स के मावकडोक गांव में ग्रामीण विकास की पहलों की समीक्षा की",
@@ -74173,47 +74214,6 @@
       },
       "source": "The Hindu Sci-Tech",
       "url": "https://www.thehindu.com/sci-tech/science/late-to-silicon-age-india-faces-long-climb-to-chip-independenc/article71757881.ece",
-      "is_vault": false
-    },
-    {
-      "id": "ca-2026-11-29-isro-invites-indian-industry-to-develop-human",
-      "title": "ISRO invites Indian industry to develop human spaceflight analog simulation facility",
-      "date": "2026-11-29",
-      "category": "Science, Tech & Defence",
-      "subcategory": "Science, Tech & Defence Brief",
-      "scope": "India",
-      "exam_tags": [
-        "UPSC",
-        "State PCS",
-        "Banking",
-        "SSC"
-      ],
-      "summary": "The Bengaluru-based HSFC has issued an Expression of Interest in this regard on November 26, 2026.",
-      "crux": "Key Exam Focus: The Bengaluru-based HSFC has issued an Expression of Interest in this regard on November 26, 2026.",
-      "takeaways": [
-        "The Bengaluru-based HSFC has issued an Expression of Interest in this regard on November 26, 2026.",
-        "Core Context: Recent institutional policy development concerning Science, Tech & Defence.",
-        "Exam Relevance: High-priority topic for prelims factual questions and mains analytical answers."
-      ],
-      "prelims_pointers": {
-        "key_agency": "ISRO / DRDO / Ministry of Defence",
-        "statutory_anchor": "Department of Space / Armed Forces Act",
-        "location": "India",
-        "facts_to_remember": "Key prelims concept under Science, Tech & Defence: Note associated constitutional articles, nodal ministry, and quantifiable targets."
-      },
-      "mcq": {
-        "question": "With reference to recent developments regarding 'ISRO invites Indian industry to develop human spaceflight analog simulation...', consider the following statements: Which is most accurate?",
-        "options": [
-          "It represents an initiative led by the designated nodal agency under Science, Tech & Defence.",
-          "It is restricted entirely to municipal administration without central involvement.",
-          "It supersedes constitutional fundamental rights under all circumstances.",
-          "It has been repealed by the Supreme Court with retrospective effect."
-        ],
-        "answer": 0,
-        "explanation": "Statement A is correct: This recent development falls directly under Science, Tech & Defence and is administered by the respective central or international regulatory bodies."
-      },
-      "source": "The Hindu Sci-Tech",
-      "url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece",
       "is_vault": false
     },
     {
