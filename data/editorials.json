@@ -1,7 +1,1515 @@
 {
-  "last_updated": "2026-12-30 07:43:55 UTC",
+  "last_updated": "2026-12-31 07:46:53 UTC",
   "total_articles": 1000,
   "articles": [
+    {
+      "id": "the-hindu-caught-in-drought-on-tamil-nadu-s-declaration-of-statewide-d",
+      "title": "Caught in drought: On Tamil Nadu’s declaration of Statewide drought",
+      "source": "The Hindu",
+      "source_type": "Newspaper Editorial",
+      "icon": "🇮🇳",
+      "category": "National Affairs",
+      "date": "2026-12-31",
+      "url": "https://www.thehindu.com/opinion/editorial/caught-in-drought-on-tamil-nadus-declaration-of-statewide-drought/article71873190.ece",
+      "reading_time": "1 min read",
+      "tone": "Balanced / Formal",
+      "crux": "Farmers should be provided liberal compensation for crop loss.",
+      "takeaways": [
+        "Farmers should be provided liberal compensation for crop loss.",
+        "Emphasizes vital strategic considerations regarding Caught in drought: On Tamil Nadu’s declaration of Statewide drought.",
+        "Emphasizes vital strategic considerations regarding Caught in drought: On Tamil Nadu’s declaration of Statewide drought."
+      ],
+      "dimensions": {
+        "economic": "Fiscal federalism considerations and public expenditure priorities necessary to support statutory mandates.",
+        "governance": "Checks and balances between executive action and legislative oversight, ensuring constitutional fidelity in Caught in drought.",
+        "social": "Protection of fundamental civil liberties, citizen-centric administrative delivery, and participatory democracy.",
+        "global": "Upholding international democratic norms, human rights treaties, and global governance rankings."
+      },
+      "way_forward": [
+        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
+        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
+        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
+      ],
+      "vocabulary": [
+        {
+          "word": "Disparity",
+          "pos": "Noun",
+          "definition": "A great difference or inequality",
+          "synonyms": [
+            "imbalance",
+            "discrepancy",
+            "gap"
+          ],
+          "antonyms": [
+            "parity",
+            "equality",
+            "similarity"
+          ],
+          "example": "Policymakers must demonstrate disparity interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Resilience",
+          "pos": "Noun",
+          "definition": "The capacity to recover quickly from difficulties; systemic toughness",
+          "synonyms": [
+            "toughness",
+            "adaptability",
+            "endurance"
+          ],
+          "antonyms": [
+            "fragility",
+            "vulnerability"
+          ],
+          "example": "Policymakers must demonstrate resilience interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Consensus",
+          "pos": "Noun",
+          "definition": "A general agreement among a group of people",
+          "synonyms": [
+            "accord",
+            "harmony",
+            "unity"
+          ],
+          "antonyms": [
+            "discord",
+            "disagreement"
+          ],
+          "example": "Policymakers must demonstrate consensus interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Caught in drought', what is the primary meaning of the term 'Disparity'?",
+        "options": [
+          "A great difference or inequality",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Disparity' is defined as: A great difference or inequality. Synonyms include imbalance, discrepancy, gap."
+      },
+      "practice_question": "Discuss the core constitutional, legal, and administrative dimensions highlighted in 'Caught in drought'. What institutional mechanisms are imperative to ensure democratic accountability?",
+      "relevance_tag": "GS Paper 2: Governance, Constitution & Public Policy",
+      "content": "This editorial analysis examines 'Caught in drought: On Tamil Nadu’s declaration of Statewide drought', published in The Hindu. The piece delves into key structural challenges and emerging trends within the National Affairs domain. Readers are advised to study the critical takeaways, 360-degree analytical dimensions, and vocabulary definitions highlighted in this digest to enrich analytical comprehension and essay writing skills."
+    },
+    {
+      "id": "livemint-r-d-imperative-india-must-address-vulnerabilities-in-defence",
+      "title": "R&D imperative: India must address vulnerabilities in defence research and development",
+      "source": "LiveMint",
+      "source_type": "Newspaper Editorial",
+      "icon": "📊",
+      "category": "Global Affairs",
+      "date": "2026-12-31",
+      "url": "https://www.livemint.com/opinion/online-views/gaps-in-indias-defence-r-d-need-urgent-attention-11798657749789.html",
+      "reading_time": "1 min read",
+      "tone": "Economic / Analytical",
+      "crux": "At a time when the defence space is increasingly becoming a tech-dominated field, India needs to invest a lot more in research and development to stay ahead of strategic rivals such as China.",
+      "takeaways": [
+        "At a time when the defence space is increasingly becoming a tech-dominated field, India needs to invest a lot more in research and development to stay ahead of strategic rivals such as China.",
+        "Emphasizes vital strategic considerations regarding R&D imperative: India must address vulnerabilities in defence research and development.",
+        "Emphasizes vital strategic considerations regarding R&D imperative: India must address vulnerabilities in defence research and development."
+      ],
+      "dimensions": {
+        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
+        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning R&D imperative.",
+        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
+        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
+      },
+      "way_forward": [
+        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
+        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
+        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
+      ],
+      "vocabulary": [
+        {
+          "word": "Imperative",
+          "pos": "Adjective / Noun",
+          "definition": "Of vital importance; crucial or an essential priority",
+          "synonyms": [
+            "vital",
+            "essential",
+            "crucial"
+          ],
+          "antonyms": [
+            "optional",
+            "negligible"
+          ],
+          "example": "R&D imperative: India must address vulnerabilities in defence research and development."
+        },
+        {
+          "word": "Fiscal",
+          "pos": "Adjective",
+          "definition": "Relating to government revenue, taxes, and public spending",
+          "synonyms": [
+            "monetary",
+            "financial",
+            "budgetary"
+          ],
+          "antonyms": [],
+          "example": "Policymakers must demonstrate fiscal interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Mitigate",
+          "pos": "Verb",
+          "definition": "Make less severe, serious, or painful",
+          "synonyms": [
+            "alleviate",
+            "reduce",
+            "diminish"
+          ],
+          "antonyms": [
+            "aggravate",
+            "intensify"
+          ],
+          "example": "Policymakers must demonstrate mitigate interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'R&D imperative', what is the primary meaning of the term 'Imperative'?",
+        "options": [
+          "Of vital importance; crucial or an essential priority",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Imperative' is defined as: Of vital importance; crucial or an essential priority. Synonyms include vital, essential, crucial."
+      },
+      "practice_question": "In light of 'R&D imperative', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
+      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
+      "content": "At a time when the defence space is increasingly becoming a tech-dominated field, India needs to invest a lot more in research and development to stay ahead of strategic rivals such as China."
+    },
+    {
+      "id": "livemint-mint-quick-edit-why-the-rupee-may-continue-to-face-challenges",
+      "title": "Mint Quick Edit | Why the rupee may continue to face challenges in the New Year",
+      "source": "LiveMint",
+      "source_type": "Newspaper Editorial",
+      "icon": "📊",
+      "category": "Economy & Banking",
+      "date": "2026-12-31",
+      "url": "https://www.livemint.com/opinion/online-views/mint-quick-edit-why-the-rupee-may-continue-to-face-challenges-in-the-new-year-11798658768371.html",
+      "reading_time": "1 min read",
+      "tone": "Economic / Analytical",
+      "crux": "The year 2026 saw the rupee stage a late recovery.",
+      "takeaways": [
+        "The year 2026 saw the rupee stage a late recovery.",
+        "But challenges could yet emerge in the next year.",
+        "Here's why policymakers would do well to keep their eyes peeled for signs of trouble."
+      ],
+      "dimensions": {
+        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to Mint Quick Edit.",
+        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
+        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
+        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
+      },
+      "way_forward": [
+        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
+        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
+        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
+      ],
+      "vocabulary": [
+        {
+          "word": "Scrutiny",
+          "pos": "Noun",
+          "definition": "Critical observation or thorough examination",
+          "synonyms": [
+            "inspection",
+            "examination",
+            "audit"
+          ],
+          "antonyms": [
+            "neglect",
+            "glance"
+          ],
+          "example": "Policymakers must demonstrate scrutiny interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Judicious",
+          "pos": "Adjective",
+          "definition": "Having, showing, or done with good judgment or sense",
+          "synonyms": [
+            "prudent",
+            "wise",
+            "discreet"
+          ],
+          "antonyms": [
+            "foolish",
+            "imprudent",
+            "rash"
+          ],
+          "example": "Policymakers must demonstrate judicious interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Substantive",
+          "pos": "Adjective",
+          "definition": "Having a firm basis in reality; meaningful, considerable",
+          "synonyms": [
+            "significant",
+            "meaningful",
+            "tangible"
+          ],
+          "antonyms": [
+            "trivial",
+            "inconsequential"
+          ],
+          "example": "Policymakers must demonstrate substantive interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Mint Quick Edit', what is the primary meaning of the term 'Scrutiny'?",
+        "options": [
+          "Critical observation or thorough examination",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Scrutiny' is defined as: Critical observation or thorough examination. Synonyms include inspection, examination, audit."
+      },
+      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'Mint Quick Edit'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
+      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
+      "content": "The year 2026 saw the rupee stage a late recovery. But challenges could yet emerge in the next year. Here's why policymakers would do well to keep their eyes peeled for signs of trouble."
+    },
+    {
+      "id": "arxiv-ai-cs-benchmarks-skills-and-workflows-agentic-ai-for-materials-s",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "source": "arXiv AI & CS",
+      "source_type": "Research Paper Digest",
+      "icon": "🤖",
+      "category": "Tech & AI Research",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "reading_time": "1 min read",
+      "tone": "Academic / Technical",
+      "crux": "47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems.",
+      "takeaways": [
+        "47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems.",
+        "We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies.",
+        "We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations."
+      ],
+      "dimensions": {
+        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
+        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around Benchmarks, Skills and Workflows.",
+        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
+        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
+      },
+      "way_forward": [
+        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
+        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
+        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
+      ],
+      "vocabulary": [
+        {
+          "word": "Benchmark",
+          "pos": "Noun / Verb",
+          "definition": "A standard or point of reference against which things may be compared",
+          "synonyms": [
+            "standard",
+            "criterion",
+            "gauge"
+          ],
+          "antonyms": [],
+          "example": "We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies."
+        },
+        {
+          "word": "Equilibrium",
+          "pos": "Noun",
+          "definition": "A state in which opposing forces or influences are balanced",
+          "synonyms": [
+            "balance",
+            "symmetry",
+            "stability"
+          ],
+          "antonyms": [
+            "imbalance",
+            "instability"
+          ],
+          "example": "Policymakers must demonstrate equilibrium interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Pragmatic",
+          "pos": "Adjective",
+          "definition": "Dealing with things sensibly and realistically based on practical considerations",
+          "synonyms": [
+            "practical",
+            "sensible",
+            "hardheaded"
+          ],
+          "antonyms": [
+            "idealistic",
+            "impractical"
+          ],
+          "example": "Policymakers must demonstrate pragmatic interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Benchmarks, Skills and Workflows', what is the primary meaning of the term 'Benchmark'?",
+        "options": [
+          "A standard or point of reference against which things may be compared",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Benchmark' is defined as: A standard or point of reference against which things may be compared. Synonyms include standard, criterion, gauge."
+      },
+      "practice_question": "Critically assess how recent advancements in 'Benchmarks, Skills and Workflows' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
+      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
+      "content": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies. To help agents choose simulation parameters and coordinate multiple steps without additional reinforcement learning, we provide domain-specific skills and executable recipes from a conventional workflow engine. We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations."
+    },
+    {
+      "id": "arxiv-ai-cs-contextual-probability-from-semantic-minimality-exact-info",
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "source": "arXiv AI & CS",
+      "source_type": "Research Paper Digest",
+      "icon": "🤖",
+      "category": "Tech & AI Research",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "reading_time": "1 min read",
+      "tone": "Academic / Technical",
+      "crux": "47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems.",
+      "takeaways": [
+        "47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems.",
+        "We show that preserving operational equivalences can force a classical representation to retain information about a preparation axis that is invisible to every permitted readout after sign randomization, and determine exactly how relaxing a measurement equivalence reduces that cost.",
+        "These findings establish semantic minimality as a quantitative principle for understanding contextual probability and provide a theoretical basis for designing information-efficient systems that integrate multiple contexts within a shared representation."
+      ],
+      "dimensions": {
+        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
+        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around Contextual Probability from Semantic Minimality.",
+        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
+        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
+      },
+      "way_forward": [
+        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
+        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
+        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
+      ],
+      "vocabulary": [
+        {
+          "word": "Tenuous",
+          "pos": "Adjective",
+          "definition": "Very weak or slight; insubstantial",
+          "synonyms": [
+            "flimsy",
+            "fragile",
+            "shaky"
+          ],
+          "antonyms": [
+            "strong",
+            "robust",
+            "firm"
+          ],
+          "example": "Policymakers must demonstrate tenuous interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Disparity",
+          "pos": "Noun",
+          "definition": "A great difference or inequality",
+          "synonyms": [
+            "imbalance",
+            "discrepancy",
+            "gap"
+          ],
+          "antonyms": [
+            "parity",
+            "equality",
+            "similarity"
+          ],
+          "example": "Policymakers must demonstrate disparity interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Resilience",
+          "pos": "Noun",
+          "definition": "The capacity to recover quickly from difficulties; systemic toughness",
+          "synonyms": [
+            "toughness",
+            "adaptability",
+            "endurance"
+          ],
+          "antonyms": [
+            "fragility",
+            "vulnerability"
+          ],
+          "example": "Policymakers must demonstrate resilience interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Contextual Probability from Semantic Minimality', what is the primary meaning of the term 'Tenuous'?",
+        "options": [
+          "Very weak or slight; insubstantial",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Tenuous' is defined as: Very weak or slight; insubstantial. Synonyms include flimsy, fragile, shaky."
+      },
+      "practice_question": "Critically assess how recent advancements in 'Contextual Probability from Semantic Minimality' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
+      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
+      "content": "arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning. By combining the relative-score structure of the tug-of-war (TOW) principle for efficient decision-making with generalized noncontextuality and information theory, we derive two exact information-cost functions that quantify how much preparation information a classical representation must retain to reproduce the decision statistics. We show that preserving operational equivalences can force a classical representation to retain information about a preparation axis that is invisible to every permitted readout after sign randomization, and determine exactly how relaxing a measurement equivalence reduces that cost. A reward-driven learning protocol demonstrates how this representational obstruction emerges through adaptation, while a physical realization illustrates the removal of redundant distinctions without altering decision statistics. These findings establish semantic minimality as a quantitative principle for understanding contextual probability and provide a theoretical basis for designing information-efficient systems that integrate multiple contexts within a shared representation."
+    },
+    {
+      "id": "arxiv-ai-cs-executable-guideline-graphs-improve-large-language-model-d",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "source": "arXiv AI & CS",
+      "source_type": "Research Paper Digest",
+      "icon": "🤖",
+      "category": "Tech & AI Research",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "reading_time": "1 min read",
+      "tone": "Academic / Technical",
+      "crux": "47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity.",
+      "takeaways": [
+        "47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity.",
+        "Management claims had the lowest coverage (routine cases: 64.",
+        "These findings warrant evaluation in independent clinical settings."
+      ],
+      "dimensions": {
+        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
+        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around Executable guideline graphs improve large language model decision making in acute myeloid leukaemia.",
+        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
+        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
+      },
+      "way_forward": [
+        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
+        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
+        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
+      ],
+      "vocabulary": [
+        {
+          "word": "Benchmark",
+          "pos": "Noun / Verb",
+          "definition": "A standard or point of reference against which things may be compared",
+          "synonyms": [
+            "standard",
+            "criterion",
+            "gauge"
+          ],
+          "antonyms": [],
+          "example": "Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions."
+        },
+        {
+          "word": "Stagnation",
+          "pos": "Noun",
+          "definition": "Prolonged period of little or no growth or progress",
+          "synonyms": [
+            "slump",
+            "downturn",
+            "inactivity"
+          ],
+          "antonyms": [
+            "growth",
+            "boom",
+            "vitality"
+          ],
+          "example": "Policymakers must demonstrate stagnation interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Salient",
+          "pos": "Adjective",
+          "definition": "Most noticeable, prominent, or important",
+          "synonyms": [
+            "striking",
+            "notable",
+            "vital"
+          ],
+          "antonyms": [
+            "minor",
+            "inconsequential"
+          ],
+          "example": "Policymakers must demonstrate salient interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Executable guideline graphs improve large language model decision making in acute myeloid leukaemia', what is the primary meaning of the term 'Benchmark'?",
+        "options": [
+          "A standard or point of reference against which things may be compared",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Benchmark' is defined as: A standard or point of reference against which things may be compared. Synonyms include standard, criterion, gauge."
+      },
+      "practice_question": "Critically assess how recent advancements in 'Executable guideline graphs improve large language model decision making in acute myeloid leukaemia' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
+      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
+      "content": "arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions. Seven large language models were studied under five workflows, including retrieval-augmented generation (RAG) and two Guideline2Action-augmented conditions. Claim-level scoring separated knowledge, clinical assessment, management and safety; stage-wise analyses compared model-derived and expert-annotated inputs, graph outputs and final responses. Results: Across 106 reasoning cases, Guideline2Action-augmented generation achieved 70.6% claim coverage versus 50.2% for unaugmented generation and 60.6% for RAG. Guideline2Action-augmented verification reached 67.7% versus 50.5% with self-verification. Management claims had the lowest coverage (routine cases: 64.2%; complex cases: 38.9%). With expert-annotated inputs, 89.8% of reference claims were covered; model-derived inputs achieved 72.3% criterion-level consistency, and some reference-consistent graph outputs were omitted from final answers. Discussion: Knowledge, assessment and management claims revealed three connected demands in clinical reasoning. Executable guideline support increased coverage across all claim types, while stage-wise analysis revealed different failure modes at the patient-interpretation and tool-integration interfaces. Conclusion: Reliable translation from clinical knowledge to management recommendations requires attention to both tool execution and downstream use of its outputs. These findings warrant evaluation in independent clinical settings."
+    },
+    {
+      "id": "arxiv-ai-cs-machine-studying",
+      "title": "Machine Studying",
+      "source": "arXiv AI & CS",
+      "source_type": "Research Paper Digest",
+      "icon": "🤖",
+      "category": "Tech & AI Research",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.47254",
+      "reading_time": "1 min read",
+      "tone": "Academic / Technical",
+      "crux": "47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book.",
+      "takeaways": [
+        "47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book.",
+        "We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories.",
+        "Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem."
+      ],
+      "dimensions": {
+        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
+        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around Machine Studying.",
+        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
+        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
+      },
+      "way_forward": [
+        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
+        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
+        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
+      ],
+      "vocabulary": [
+        {
+          "word": "Benchmark",
+          "pos": "Noun / Verb",
+          "definition": "A standard or point of reference against which things may be compared",
+          "synonyms": [
+            "standard",
+            "criterion",
+            "gauge"
+          ],
+          "antonyms": [],
+          "example": "We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories."
+        },
+        {
+          "word": "Consensus",
+          "pos": "Noun",
+          "definition": "A general agreement among a group of people",
+          "synonyms": [
+            "accord",
+            "harmony",
+            "unity"
+          ],
+          "antonyms": [
+            "discord",
+            "disagreement"
+          ],
+          "example": "Policymakers must demonstrate consensus interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Contentious",
+          "pos": "Adjective",
+          "definition": "Causing or likely to cause an argument; controversial",
+          "synonyms": [
+            "disputed",
+            "controversial",
+            "debated"
+          ],
+          "antonyms": [
+            "uncontroversial",
+            "peaceful"
+          ],
+          "example": "Policymakers must demonstrate contentious interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Machine Studying', what is the primary meaning of the term 'Benchmark'?",
+        "options": [
+          "A standard or point of reference against which things may be compared",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Benchmark' is defined as: A standard or point of reference against which things may be compared. Synonyms include standard, criterion, gauge."
+      },
+      "practice_question": "Critically assess how recent advancements in 'Machine Studying' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
+      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
+      "content": "arXiv:2612.47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy. But how can we measure expertise in a new domain where human experts are not readily available? We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories. We then compare simple approaches to studying (reading, memorization, practice, and scaffolding) and find that practice shows the clearest improvement in expertise. Despite that, most of its gains transfer across corpora, suggesting that the agent might largely be learning domain-agnostic open-book skills. Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem."
+    },
+    {
+      "id": "arxiv-ai-cs-looped-rsi-when-the-consolidated-whole-is-greater-than-the",
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "source": "arXiv AI & CS",
+      "source_type": "Research Paper Digest",
+      "icon": "🤖",
+      "category": "Tech & AI Research",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.47265",
+      "reading_time": "1 min read",
+      "tone": "Academic / Technical",
+      "crux": "47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents.",
+      "takeaways": [
+        "47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents.",
+        "Rather than selecting only among existing agents, Looped-RSI reasons over the evidence accumulated across the population to construct a successor, while separately consolidating the improver according to the quality of the descendants it produces.",
+        "These results suggest that recursive progress need not reside in a single lineage or a single agent state, but can emerge across the search process and be made heritable through consolidation."
+      ],
+      "dimensions": {
+        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
+        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around Looped-RSI.",
+        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
+        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
+      },
+      "way_forward": [
+        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
+        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
+        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
+      ],
+      "vocabulary": [
+        {
+          "word": "Paradigm",
+          "pos": "Noun",
+          "definition": "A typical example or pattern of something; a framework of ideas",
+          "synonyms": [
+            "model",
+            "archetype",
+            "framework"
+          ],
+          "antonyms": [],
+          "example": "We identify two structural limitations of this paradigm."
+        },
+        {
+          "word": "Equitable",
+          "pos": "Adjective",
+          "definition": "Fair, impartial, and just to all parties",
+          "synonyms": [
+            "fair",
+            "just",
+            "unbiased"
+          ],
+          "antonyms": [
+            "unfair",
+            "inequitable",
+            "biased"
+          ],
+          "example": "Policymakers must demonstrate equitable interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Ostensible",
+          "pos": "Adjective",
+          "definition": "Stated or appearing to be true, but not necessarily so",
+          "synonyms": [
+            "apparent",
+            "superficial",
+            "professed"
+          ],
+          "antonyms": [
+            "genuine",
+            "actual"
+          ],
+          "example": "Policymakers must demonstrate ostensible interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Looped-RSI', what is the primary meaning of the term 'Paradigm'?",
+        "options": [
+          "A typical example or pattern of something; a framework of ideas",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Paradigm' is defined as: A typical example or pattern of something; a framework of ideas. Synonyms include model, archetype, framework."
+      },
+      "practice_question": "Critically assess how recent advancements in 'Looped-RSI' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
+      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
+      "content": "arXiv:2612.47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. First, useful progress can become fragmented across lineages: a population may accumulate complementary discoveries that are not jointly realized by any individual agent. Second, task capability and self-improvement capability are inherited together even though they require different forms of feedback. We introduce \\textbf{Looped-RSI}, which augments branching self-improvement with periodic population-level consolidation. Rather than selecting only among existing agents, Looped-RSI reasons over the evidence accumulated across the population to construct a successor, while separately consolidating the improver according to the quality of the descendants it produces. Across several interactive environments, using both Qwen and Gemini models, Looped-RSI produces stronger self-improvement trajectories at comparable or lower total inference cost, reaching up to \\textbf{9.9$\\times$} higher best scores than HyperAgent. We further show that consolidation can recover substantial progress from populations in which every individual agent receives zero reward, and that the resulting improvers transfer effectively to previously unseen environments. These results suggest that recursive progress need not reside in a single lineage or a single agent state, but can emerge across the search process and be made heritable through consolidation."
+    },
+    {
+      "id": "arxiv-ai-cs-semantic-agent-a-framework-for-ontology-engineering-with-l",
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "source": "arXiv AI & CS",
+      "source_type": "Research Paper Digest",
+      "icon": "🤖",
+      "category": "Tech & AI Research",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.47277",
+      "reading_time": "2 min read",
+      "tone": "Academic / Technical",
+      "crux": "47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment.",
+      "takeaways": [
+        "47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment.",
+        "We also evaluated Semantic Agents on two ontology matching tracks of the Ontology Alignment Evaluation Initiative (OAEI) 2026.",
+        "com/Semantic-Agent/Semantic-Agent}{the GitHub Repository}."
+      ],
+      "dimensions": {
+        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
+        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around Semantic-Agent.",
+        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
+        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
+      },
+      "way_forward": [
+        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
+        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
+        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
+      ],
+      "vocabulary": [
+        {
+          "word": "Fiscal",
+          "pos": "Adjective",
+          "definition": "Relating to government revenue, taxes, and public spending",
+          "synonyms": [
+            "monetary",
+            "financial",
+            "budgetary"
+          ],
+          "antonyms": [],
+          "example": "Policymakers must demonstrate fiscal interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Mitigate",
+          "pos": "Verb",
+          "definition": "Make less severe, serious, or painful",
+          "synonyms": [
+            "alleviate",
+            "reduce",
+            "diminish"
+          ],
+          "antonyms": [
+            "aggravate",
+            "intensify"
+          ],
+          "example": "Policymakers must demonstrate mitigate interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Stagnation",
+          "pos": "Noun",
+          "definition": "Prolonged period of little or no growth or progress",
+          "synonyms": [
+            "slump",
+            "downturn",
+            "inactivity"
+          ],
+          "antonyms": [
+            "growth",
+            "boom",
+            "vitality"
+          ],
+          "example": "Policymakers must demonstrate stagnation interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Semantic-Agent', what is the primary meaning of the term 'Fiscal'?",
+        "options": [
+          "Relating to government revenue, taxes, and public spending",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Fiscal' is defined as: Relating to government revenue, taxes, and public spending. Synonyms include monetary, financial, budgetary."
+      },
+      "practice_question": "Critically assess how recent advancements in 'Semantic-Agent' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
+      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
+      "content": "arXiv:2612.47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks. Semantic Agents provides 64 tools, a command-line interface (CLI), predefined workflows, and six agents that leverage these capabilities. The framework also supports interactive use through a conversational interface or through a Model Context Protocol (MCP) server that integrates with external agentic tools such as Claude Code, enabling interactive, human-in-the-loop ontology engineering. It also supports a non-interactive mode, allowing external applications to invoke its capabilities programmatically and integrate ontology engineering tasks into automated workflows. To validate the framework, we developed an automated end-to-end functional test suite covering 28 ontology engineering tasks, ranging from ontology matching and concept placement to change review and question answering, using a mixture of synthetic and small, widely used ontologies. The evaluation was conducted using a lightweight off-the-shelf model, Claude Haiku~5.5, and Semantic-Agent passes 132 runs out of 139. We also evaluated Semantic Agents on two ontology matching tracks of the Ontology Alignment Evaluation Initiative (OAEI) 2026. For the Anatomy track, it reaches an F1 of 0.955, against 0.951 (the best system of OAEI 2026). For the Digital Humanities track, the best setup reaches a mean F1 of 0.81 with off-the-shelf models, and a mean F1 of 0.80 with an open-weight model, over the eight test cases, against 0.61 for the best system of OAEI 2026. The source code of Semantic-Agent is at \\href{https://github.com/Semantic-Agent/Semantic-Agent}{the GitHub Repository}."
+    },
+    {
+      "id": "arxiv-ai-cs-causalmix-benchmarking-hybrid-causal-discovery-with-langua",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "source": "arXiv AI & CS",
+      "source_type": "Research Paper Digest",
+      "icon": "🤖",
+      "category": "Global Affairs",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.47348",
+      "reading_time": "1 min read",
+      "tone": "Academic / Technical",
+      "crux": "47348v1 Announce Type: new Abstract: Classical causal discovery methods infer structure from numerical data.",
+      "takeaways": [
+        "47348v1 Announce Type: new Abstract: Classical causal discovery methods infer structure from numerical data.",
+        "48% achieved by GIES, the strongest data-only method evaluated on every graph.",
+        "These findings motivate four open problems in building models that can reason over large datasets and recognize when numerical evidence warrants revising prior knowledge."
+      ],
+      "dimensions": {
+        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
+        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning CausalMix.",
+        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
+        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
+      },
+      "way_forward": [
+        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
+        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
+        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
+      ],
+      "vocabulary": [
+        {
+          "word": "Benchmark",
+          "pos": "Noun / Verb",
+          "definition": "A standard or point of reference against which things may be compared",
+          "synonyms": [
+            "standard",
+            "criterion",
+            "gauge"
+          ],
+          "antonyms": [],
+          "example": "We benchmark seven LLMs on 31 causal graphs."
+        },
+        {
+          "word": "Equitable",
+          "pos": "Adjective",
+          "definition": "Fair, impartial, and just to all parties",
+          "synonyms": [
+            "fair",
+            "just",
+            "unbiased"
+          ],
+          "antonyms": [
+            "unfair",
+            "inequitable",
+            "biased"
+          ],
+          "example": "Policymakers must demonstrate equitable interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Ostensible",
+          "pos": "Adjective",
+          "definition": "Stated or appearing to be true, but not necessarily so",
+          "synonyms": [
+            "apparent",
+            "superficial",
+            "professed"
+          ],
+          "antonyms": [
+            "genuine",
+            "actual"
+          ],
+          "example": "Policymakers must demonstrate ostensible interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'CausalMix', what is the primary meaning of the term 'Benchmark'?",
+        "options": [
+          "A standard or point of reference against which things may be compared",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Benchmark' is defined as: A standard or point of reference against which things may be compared. Synonyms include standard, criterion, gauge."
+      },
+      "practice_question": "In light of 'CausalMix', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
+      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
+      "content": "arXiv:2612.47348v1 Announce Type: new Abstract: Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed. We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra's mean directed-edge $F_1$ from 53.32% to 62.63%, above the 59.48% achieved by GIES, the strongest data-only method evaluated on every graph. On the 21 graphs where both methods use the same full sample budget, GPT-6-Astra trails GIES with metadata alone (59.18% versus 69.61%) but outperforms it with samples (74.65%). GPT-6-Astra leads on small graphs and rivals classical methods on mid-sized graphs. Its accuracy drops sharply on large graphs, where only one of 11 full-budget prompts fits its context window. To understand how GPT-6-Astra uses numerical evidence, we examine its predictions when labels are hidden or misleading. With anonymous labels, interventional samples help GPT-6-Astra distinguish cause from effect. When we change causal relationships but keep variable names fixed, GPT-6-Astra rejects most obsolete edges yet recovers only 52.13% of new edges. These findings motivate four open problems in building models that can reason over large datasets and recognize when numerical evidence warrants revising prior knowledge."
+    },
+    {
+      "id": "arxiv-ai-cs-qurepair-diagnosis-guided-llm-repair-for-multi-framework-q",
+      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "source": "arXiv AI & CS",
+      "source_type": "Research Paper Digest",
+      "icon": "🤖",
+      "category": "Tech & AI Research",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.47351",
+      "reading_time": "1 min read",
+      "tone": "Academic / Technical",
+      "crux": "47351v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks.",
+      "takeaways": [
+        "47351v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks.",
+        "With GPT-4o, QuRepair achieves 62.",
+        "Code and benchmark artifacts are available at https://github."
+      ],
+      "dimensions": {
+        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
+        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around QuRepair.",
+        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
+        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
+      },
+      "way_forward": [
+        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
+        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
+        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
+      ],
+      "vocabulary": [
+        {
+          "word": "Benchmark",
+          "pos": "Noun / Verb",
+          "definition": "A standard or point of reference against which things may be compared",
+          "synonyms": [
+            "standard",
+            "criterion",
+            "gauge"
+          ],
+          "antonyms": [],
+          "example": "Code and benchmark artifacts are available at https://github."
+        },
+        {
+          "word": "Benchmark",
+          "pos": "Noun / Verb",
+          "definition": "A standard or point of reference against which things may be compared",
+          "synonyms": [
+            "standard",
+            "criterion",
+            "gauge"
+          ],
+          "antonyms": [],
+          "example": "Policymakers must demonstrate benchmark interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Hegemony",
+          "pos": "Noun",
+          "definition": "Leadership or dominance, especially by one state or group over others",
+          "synonyms": [
+            "dominance",
+            "supremacy",
+            "ascendancy"
+          ],
+          "antonyms": [
+            "subordination",
+            "equality"
+          ],
+          "example": "Policymakers must demonstrate hegemony interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'QuRepair', what is the primary meaning of the term 'Benchmark'?",
+        "options": [
+          "A standard or point of reference against which things may be compared",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Benchmark' is defined as: A standard or point of reference against which things may be compared. Synonyms include standard, criterion, gauge."
+      },
+      "practice_question": "Critically assess how recent advancements in 'QuRepair' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
+      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
+      "content": "arXiv:2612.47351v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks. We introduce QuRepair, a structured quantum-aware repair framework in which static linter diagnostics, API evidence, and quantum-semantic rules inform a structured typed diagnosis produced by a decision model (Jev). A separate repair LLM uses this diagnosis and a textual circuit rendering to iteratively repair the program. For controlled evaluation, we also introduce a multi-framework fault-injection methodology spanning Qiskit, Cirq, PennyLane, and OpenQASM. Faults are defined by their intended effect and aligned across frameworks through canonical-source mutation and validated translation, with API faults realized through framework-specific mutations. Real-world Bugs4Q-Robust faults provide an independent external evaluation. Evaluating five general-purpose and quantum-specific baselines, we find that existing methods vary substantially across frameworks and struggle on quantum-semantic faults, especially relative-phase and noncommuting operation-order errors. With GPT-4o, QuRepair achieves 62.83% overall repair success, 15.79 percentage points above the strongest baseline at 47.04%, with the highest success on three frameworks and a tie with the strongest baseline on OpenQASM. It also leads on real-world Bugs4Q-Robust faults (72.4% vs. 62.1% for the next-best method, and 21 vs. 18 of 29 tasks), and its advantage over direct repair persists across four underlying LLMs. Ablation results further demonstrate the contribution of quantum-semantic evidence, whose removal reduces repair success by 7.40 percentage points. Code and benchmark artifacts are available at https://github.com/JawadKotaichh/qurepair."
+    },
+    {
+      "id": "the-hindu-chill-and-fog-on-the-winter-session-of-parliament",
+      "title": "Chill and fog: On the winter session of Parliament",
+      "source": "The Hindu",
+      "source_type": "Newspaper Editorial",
+      "icon": "🇮🇳",
+      "category": "Polity & Governance",
+      "date": "2026-12-30",
+      "url": "https://www.thehindu.com/opinion/editorial/chill-and-fog-on-the-winter-session-of-parliament/article71873171.ece",
+      "reading_time": "1 min read",
+      "tone": "Balanced / Formal",
+      "crux": "Important Bills should not be pushed through without deliberation.",
+      "takeaways": [
+        "Important Bills should not be pushed through without deliberation.",
+        "Emphasizes vital strategic considerations regarding Chill and fog: On the winter session of Parliament.",
+        "Emphasizes vital strategic considerations regarding Chill and fog: On the winter session of Parliament."
+      ],
+      "dimensions": {
+        "economic": "Fiscal federalism considerations and public expenditure priorities necessary to support statutory mandates.",
+        "governance": "Checks and balances between executive action and legislative oversight, ensuring constitutional fidelity in Chill and fog.",
+        "social": "Protection of fundamental civil liberties, citizen-centric administrative delivery, and participatory democracy.",
+        "global": "Upholding international democratic norms, human rights treaties, and global governance rankings."
+      },
+      "way_forward": [
+        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
+        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
+        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
+      ],
+      "vocabulary": [
+        {
+          "word": "Hegemony",
+          "pos": "Noun",
+          "definition": "Leadership or dominance, especially by one state or group over others",
+          "synonyms": [
+            "dominance",
+            "supremacy",
+            "ascendancy"
+          ],
+          "antonyms": [
+            "subordination",
+            "equality"
+          ],
+          "example": "Policymakers must demonstrate hegemony interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Imperative",
+          "pos": "Adjective / Noun",
+          "definition": "Of vital importance; crucial or an essential priority",
+          "synonyms": [
+            "vital",
+            "essential",
+            "crucial"
+          ],
+          "antonyms": [
+            "optional",
+            "negligible"
+          ],
+          "example": "Policymakers must demonstrate imperative interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Complacency",
+          "pos": "Noun",
+          "definition": "A feeling of smug or uncritical self-satisfaction with current conditions",
+          "synonyms": [
+            "smugness",
+            "self-satisfaction",
+            "inertia"
+          ],
+          "antonyms": [
+            "vigilance",
+            "alertness"
+          ],
+          "example": "Policymakers must demonstrate complacency interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Chill and fog', what is the primary meaning of the term 'Hegemony'?",
+        "options": [
+          "Leadership or dominance, especially by one state or group over others",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Hegemony' is defined as: Leadership or dominance, especially by one state or group over others. Synonyms include dominance, supremacy, ascendancy."
+      },
+      "practice_question": "Discuss the core constitutional, legal, and administrative dimensions highlighted in 'Chill and fog'. What institutional mechanisms are imperative to ensure democratic accountability?",
+      "relevance_tag": "GS Paper 2: Governance, Constitution & Public Policy",
+      "content": "This editorial analysis examines 'Chill and fog: On the winter session of Parliament', published in The Hindu. The piece delves into key structural challenges and emerging trends within the Polity & Governance domain. Readers are advised to study the critical takeaways, 360-degree analytical dimensions, and vocabulary definitions highlighted in this digest to enrich analytical comprehension and essay writing skills."
+    },
+    {
+      "id": "livemint-india-should-spread-its-wings-into-general-aviation-to-suppor",
+      "title": "India should spread its wings into general aviation to support its ambitions",
+      "source": "LiveMint",
+      "source_type": "Newspaper Editorial",
+      "icon": "📊",
+      "category": "Economy & Banking",
+      "date": "2026-12-30",
+      "url": "https://www.livemint.com/opinion/online-views/india-should-spread-its-wings-into-general-aviation-to-support-its-ambitions-11798553150449.html",
+      "reading_time": "1 min read",
+      "tone": "Economic / Analytical",
+      "crux": "India’s aerospace goal to become a major aerospace manufacturing power cannot rest on defence orders and commercial aircraft demand alone.",
+      "takeaways": [
+        "India’s aerospace goal to become a major aerospace manufacturing power cannot rest on defence orders and commercial aircraft demand alone.",
+        "Here's how creating a market for private aircraft ownership can help the country achieve its aviation aspirations.",
+        "Emphasizes vital strategic considerations regarding India should spread its wings into general aviation to support its ambitions."
+      ],
+      "dimensions": {
+        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to India should spread its wings into general aviation to support its ambitions.",
+        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
+        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
+        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
+      },
+      "way_forward": [
+        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
+        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
+        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
+      ],
+      "vocabulary": [
+        {
+          "word": "Conundrum",
+          "pos": "Noun",
+          "definition": "A confusing and difficult problem or dilemma",
+          "synonyms": [
+            "dilemma",
+            "puzzle",
+            "quandary"
+          ],
+          "antonyms": [
+            "solution",
+            "clarity"
+          ],
+          "example": "Policymakers must demonstrate conundrum interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Rigorous",
+          "pos": "Adjective",
+          "definition": "Extremely thorough, exhaustive, and exacting",
+          "synonyms": [
+            "meticulous",
+            "exacting",
+            "stringent"
+          ],
+          "antonyms": [
+            "lax",
+            "careless",
+            "superficial"
+          ],
+          "example": "Policymakers must demonstrate rigorous interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Exacerbate",
+          "pos": "Verb",
+          "definition": "To make a problem, bad situation, or negative feeling worse",
+          "synonyms": [
+            "aggravate",
+            "worsen",
+            "inflame"
+          ],
+          "antonyms": [
+            "alleviate",
+            "ameliorate"
+          ],
+          "example": "Policymakers must demonstrate exacerbate interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'India should spread its wings into general aviation to support its ambitions', what is the primary meaning of the term 'Conundrum'?",
+        "options": [
+          "A confusing and difficult problem or dilemma",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Conundrum' is defined as: A confusing and difficult problem or dilemma. Synonyms include dilemma, puzzle, quandary."
+      },
+      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'India should spread its wings into general aviation to support its ambitions'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
+      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
+      "content": "India’s aerospace goal to become a major aerospace manufacturing power cannot rest on defence orders and commercial aircraft demand alone. Here's how creating a market for private aircraft ownership can help the country achieve its aviation aspirations."
+    },
+    {
+      "id": "livemint-cuba-strikes-does-the-trump-administration-have-an-endgame-in",
+      "title": "Cuba strikes: Does the Trump administration have an endgame in mind?",
+      "source": "LiveMint",
+      "source_type": "Newspaper Editorial",
+      "icon": "📊",
+      "category": "Economy & Banking",
+      "date": "2026-12-30",
+      "url": "https://www.livemint.com/opinion/online-views/cuba-strikes-does-the-trump-administration-have-an-endgame-in-mind-11798552992102.html",
+      "reading_time": "1 min read",
+      "tone": "Economic / Analytical",
+      "crux": "With the strikes on the Caribbean island, US President Donald Trump's administration has gone where no president has in decades.",
+      "takeaways": [
+        "With the strikes on the Caribbean island, US President Donald Trump's administration has gone where no president has in decades.",
+        "But without clearly defined goals, a transition plan and an exit strategy, it could spell trouble for America.",
+        "Emphasizes vital strategic considerations regarding Cuba strikes: Does the Trump administration have an endgame in mind?."
+      ],
+      "dimensions": {
+        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to Cuba strikes.",
+        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
+        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
+        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
+      },
+      "way_forward": [
+        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
+        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
+        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
+      ],
+      "vocabulary": [
+        {
+          "word": "Resilience",
+          "pos": "Noun",
+          "definition": "The capacity to recover quickly from difficulties; systemic toughness",
+          "synonyms": [
+            "toughness",
+            "adaptability",
+            "endurance"
+          ],
+          "antonyms": [
+            "fragility",
+            "vulnerability"
+          ],
+          "example": "Policymakers must demonstrate resilience interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Consensus",
+          "pos": "Noun",
+          "definition": "A general agreement among a group of people",
+          "synonyms": [
+            "accord",
+            "harmony",
+            "unity"
+          ],
+          "antonyms": [
+            "discord",
+            "disagreement"
+          ],
+          "example": "Policymakers must demonstrate consensus interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Contentious",
+          "pos": "Adjective",
+          "definition": "Causing or likely to cause an argument; controversial",
+          "synonyms": [
+            "disputed",
+            "controversial",
+            "debated"
+          ],
+          "antonyms": [
+            "uncontroversial",
+            "peaceful"
+          ],
+          "example": "Policymakers must demonstrate contentious interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Cuba strikes', what is the primary meaning of the term 'Resilience'?",
+        "options": [
+          "The capacity to recover quickly from difficulties; systemic toughness",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Resilience' is defined as: The capacity to recover quickly from difficulties; systemic toughness. Synonyms include toughness, adaptability, endurance."
+      },
+      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'Cuba strikes'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
+      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
+      "content": "With the strikes on the Caribbean island, US President Donald Trump's administration has gone where no president has in decades. But without clearly defined goals, a transition plan and an exit strategy, it could spell trouble for America. Here's why."
+    },
+    {
+      "id": "livemint-imagined-future-what-would-a-world-led-by-algorithms-look-lik",
+      "title": "Imagined future: What would a world led by algorithms look like in the late 21st century?",
+      "source": "LiveMint",
+      "source_type": "Newspaper Editorial",
+      "icon": "📊",
+      "category": "Economy & Banking",
+      "date": "2026-12-30",
+      "url": "https://www.livemint.com/opinion/online-views/imagined-future-what-would-a-world-led-by-algorithms-look-like-in-the-late-21st-century-11798552809862.html",
+      "reading_time": "1 min read",
+      "tone": "Economic / Analytical",
+      "crux": "It may be less dystopic than the doomsday scenario some predict but still involve a full rupture from the world.",
+      "takeaways": [
+        "It may be less dystopic than the doomsday scenario some predict but still involve a full rupture from the world.",
+        "Three fundamental technological revolutions will likely have a profound impact on life as we know it.",
+        "Emphasizes vital strategic considerations regarding Imagined future: What would a world led by algorithms look like in the late 21st century?."
+      ],
+      "dimensions": {
+        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to Imagined future.",
+        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
+        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
+        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
+      },
+      "way_forward": [
+        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
+        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
+        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
+      ],
+      "vocabulary": [
+        {
+          "word": "Ubiquitous",
+          "pos": "Adjective",
+          "definition": "Present, appearing, or found everywhere",
+          "synonyms": [
+            "omnipresent",
+            "pervasive",
+            "everywhere"
+          ],
+          "antonyms": [
+            "rare",
+            "scarce"
+          ],
+          "example": "Policymakers must demonstrate ubiquitous interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Equitable",
+          "pos": "Adjective",
+          "definition": "Fair, impartial, and just to all parties",
+          "synonyms": [
+            "fair",
+            "just",
+            "unbiased"
+          ],
+          "antonyms": [
+            "unfair",
+            "inequitable",
+            "biased"
+          ],
+          "example": "Policymakers must demonstrate equitable interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Ostensible",
+          "pos": "Adjective",
+          "definition": "Stated or appearing to be true, but not necessarily so",
+          "synonyms": [
+            "apparent",
+            "superficial",
+            "professed"
+          ],
+          "antonyms": [
+            "genuine",
+            "actual"
+          ],
+          "example": "Policymakers must demonstrate ostensible interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Imagined future', what is the primary meaning of the term 'Ubiquitous'?",
+        "options": [
+          "Present, appearing, or found everywhere",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Ubiquitous' is defined as: Present, appearing, or found everywhere. Synonyms include omnipresent, pervasive, everywhere."
+      },
+      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'Imagined future'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
+      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
+      "content": "It may be less dystopic than the doomsday scenario some predict but still involve a full rupture from the world. Three fundamental technological revolutions will likely have a profound impact on life as we know it."
+    },
+    {
+      "id": "livemint-india-s-inflation-divide-why-some-states-are-feeling-the-pinc",
+      "title": "India’s inflation divide: why some states are feeling the pinch more",
+      "source": "LiveMint",
+      "source_type": "Newspaper Editorial",
+      "icon": "📊",
+      "category": "Economy & Banking",
+      "date": "2026-12-30",
+      "url": "https://www.livemint.com/opinion/online-views/southern-states-higher-inflation-india-fiscal-federalism-11798606319452.html",
+      "reading_time": "1 min read",
+      "tone": "Economic / Analytical",
+      "crux": "Inflation is running higher in several southern states than in the north.",
+      "takeaways": [
+        "Inflation is running higher in several southern states than in the north.",
+        "The gap reflects differences in wages, welfare spending and the limits of states’ fiscal powers.",
+        "Emphasizes vital strategic considerations regarding India’s inflation divide: why some states are feeling the pinch more."
+      ],
+      "dimensions": {
+        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to India’s inflation divide.",
+        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
+        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
+        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
+      },
+      "way_forward": [
+        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
+        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
+        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
+      ],
+      "vocabulary": [
+        {
+          "word": "Fiscal",
+          "pos": "Adjective",
+          "definition": "Relating to government revenue, taxes, and public spending",
+          "synonyms": [
+            "monetary",
+            "financial",
+            "budgetary"
+          ],
+          "antonyms": [],
+          "example": "The gap reflects differences in wages, welfare spending and the limits of states’ fiscal powers."
+        },
+        {
+          "word": "Calamitous",
+          "pos": "Adjective",
+          "definition": "Catastrophic or disastrous",
+          "synonyms": [
+            "disastrous",
+            "ruinous",
+            "dire"
+          ],
+          "antonyms": [
+            "beneficial",
+            "advantageous"
+          ],
+          "example": "Policymakers must demonstrate calamitous interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Benchmark",
+          "pos": "Noun / Verb",
+          "definition": "A standard or point of reference against which things may be compared",
+          "synonyms": [
+            "standard",
+            "criterion",
+            "gauge"
+          ],
+          "antonyms": [],
+          "example": "Policymakers must demonstrate benchmark interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'India’s inflation divide', what is the primary meaning of the term 'Fiscal'?",
+        "options": [
+          "Relating to government revenue, taxes, and public spending",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Fiscal' is defined as: Relating to government revenue, taxes, and public spending. Synonyms include monetary, financial, budgetary."
+      },
+      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'India’s inflation divide'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
+      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
+      "content": "Inflation is running higher in several southern states than in the north. The gap reflects differences in wages, welfare spending and the limits of states’ fiscal powers."
+    },
+    {
+      "id": "the-guardian-the-guardian-view-on-loneliness-we-ignore-the-need-for-so",
+      "title": "The Guardian view on loneliness: we ignore the need for social connection at our peril",
+      "source": "The Guardian",
+      "source_type": "Newspaper Editorial",
+      "icon": "🌍",
+      "category": "Global Affairs",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril",
+      "reading_time": "1 min read",
+      "tone": "Progressive / Critical",
+      "crux": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+      "takeaways": [
+        "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+        "A slew of reports in recent months has pushed disengaged and socially isolated young people to the top of the political agenda, where they are likely to stay in 2027.",
+        "In extreme cases, social isolation has been linked to radicalisation."
+      ],
+      "dimensions": {
+        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
+        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning The Guardian view on loneliness.",
+        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
+        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
+      },
+      "way_forward": [
+        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
+        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
+        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
+      ],
+      "vocabulary": [
+        {
+          "word": "Mitigate",
+          "pos": "Verb",
+          "definition": "Make less severe, serious, or painful",
+          "synonyms": [
+            "alleviate",
+            "reduce",
+            "diminish"
+          ],
+          "antonyms": [
+            "aggravate",
+            "intensify"
+          ],
+          "example": "Policymakers must demonstrate mitigate interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Stagnation",
+          "pos": "Noun",
+          "definition": "Prolonged period of little or no growth or progress",
+          "synonyms": [
+            "slump",
+            "downturn",
+            "inactivity"
+          ],
+          "antonyms": [
+            "growth",
+            "boom",
+            "vitality"
+          ],
+          "example": "Policymakers must demonstrate stagnation interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Salient",
+          "pos": "Adjective",
+          "definition": "Most noticeable, prominent, or important",
+          "synonyms": [
+            "striking",
+            "notable",
+            "vital"
+          ],
+          "antonyms": [
+            "minor",
+            "inconsequential"
+          ],
+          "example": "Policymakers must demonstrate salient interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'The Guardian view on loneliness', what is the primary meaning of the term 'Mitigate'?",
+        "options": [
+          "Make less severe, serious, or painful",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Mitigate' is defined as: Make less severe, serious, or painful. Synonyms include alleviate, reduce, diminish."
+      },
+      "practice_question": "In light of 'The Guardian view on loneliness', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
+      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
+      "content": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at growing concerns about young people who lack friends When Zadie Smith published Swing Time a decade ago, it confirmed friendship’s place in the literary zeitgeist. Like Elena Ferrante’s Neapolitan quartet, this was far from an idealised portrait: rivalry and betrayal loomed large. But both authors took the bonds between children seriously and recognised their formative place in growing up. It seems ironic, looking back, that 2016 was also the year that young people’s friendships in England “ fell off a cliff ” – in the words of Ellie Harris of the Institute for Public Policy Research (IPPR). A slew of reports in recent months has pushed disengaged and socially isolated young people to the top of the political agenda, where they are likely to stay in 2027. Research by the IPPR showed that while loneliness among adults is relatively stable , among young people it has soared. One in 20 of those aged 16 to 21 said that they had no close friends at all. The UK reviews of mental health and economic inactivity led by Peter Fonagy and Alan Milburn respectively also highlighted serious concerns around wellbeing, and conditions including anxiety and depression. Speaking about his report on young people who are not in education, employment or training, Mr Milburn referred often to young people alone in their rooms, doomscrolling. In extreme cases, social isolation has been linked to radicalisation. Continue reading..."
+    },
     {
       "id": "the-hindu-back-from-the-border-on-sheikh-hasina-s-bid-to-return-to-ban",
       "title": "Back from the border on Sheikh Hasina’s bid to return to Bangladesh",
@@ -87927,1528 +89435,6 @@
       "practice_question": "Critically assess how recent advancements in 'Sustainable development' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
       "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
       "content": "Sustainability is not alien to Indian thought and the country need not accept the vision that developed countries impose on it. Here's why India must own its idea of sustainability and negotiate more meaningful provisions in its free trade agreements."
-    },
-    {
-      "id": "livemint-regtech-could-eventually-help-enable-legal-compliance-but-fir",
-      "title": "Regtech could eventually help enable legal compliance—but first we must be able to understand how AI works",
-      "source": "LiveMint",
-      "source_type": "Newspaper Editorial",
-      "icon": "📊",
-      "category": "Tech & AI Research",
-      "date": "2026-11-10",
-      "url": "https://www.livemint.com/opinion/online-views/regtech-could-help-enable-legal-compliance-but-first-we-must-understand-how-ai-works-11794289980222.html",
-      "reading_time": "1 min read",
-      "tone": "Economic / Analytical",
-      "crux": "A breakthrough in figuring out how artificial intelligence (AI) models reach an answer could help keep regulatory repositories updated even with obligations arising from judicial pronouncements.",
-      "takeaways": [
-        "A breakthrough in figuring out how artificial intelligence (AI) models reach an answer could help keep regulatory repositories updated even with obligations arising from judicial pronouncements.",
-        "Till that can be done at scale, today's repositories should be designed keeping that eventuality in mind.",
-        "Emphasizes vital strategic considerations regarding Regtech could eventually help enable legal compliance—but first we must be able to understand how AI works."
-      ],
-      "dimensions": {
-        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
-        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around Regtech could eventually help enable legal compliance—but first we must be able to understand how AI works.",
-        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
-        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
-      },
-      "way_forward": [
-        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
-        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
-        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
-      ],
-      "vocabulary": [
-        {
-          "word": "Paradigm",
-          "pos": "Noun",
-          "definition": "A typical example or pattern of something; a framework of ideas",
-          "synonyms": [
-            "model",
-            "archetype",
-            "framework"
-          ],
-          "antonyms": [],
-          "example": "Policymakers must demonstrate paradigm interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Conundrum",
-          "pos": "Noun",
-          "definition": "A confusing and difficult problem or dilemma",
-          "synonyms": [
-            "dilemma",
-            "puzzle",
-            "quandary"
-          ],
-          "antonyms": [
-            "solution",
-            "clarity"
-          ],
-          "example": "Policymakers must demonstrate conundrum interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Rigorous",
-          "pos": "Adjective",
-          "definition": "Extremely thorough, exhaustive, and exacting",
-          "synonyms": [
-            "meticulous",
-            "exacting",
-            "stringent"
-          ],
-          "antonyms": [
-            "lax",
-            "careless",
-            "superficial"
-          ],
-          "example": "Policymakers must demonstrate rigorous interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Regtech could eventually help enable legal compliance—but first we must be able to understand how AI works', what is the primary meaning of the term 'Paradigm'?",
-        "options": [
-          "A typical example or pattern of something; a framework of ideas",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Paradigm' is defined as: A typical example or pattern of something; a framework of ideas. Synonyms include model, archetype, framework."
-      },
-      "practice_question": "Critically assess how recent advancements in 'Regtech could eventually help enable legal compliance—but first we must be able to understand how AI works' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
-      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
-      "content": "A breakthrough in figuring out how artificial intelligence (AI) models reach an answer could help keep regulatory repositories updated even with obligations arising from judicial pronouncements. Till that can be done at scale, today's repositories should be designed keeping that eventuality in mind."
-    },
-    {
-      "id": "livemint-why-union-budget-2027-28-should-focus-on-resilience-and-refor",
-      "title": "Why Union Budget 2027-28 should focus on resilience and reform",
-      "source": "LiveMint",
-      "source_type": "Newspaper Editorial",
-      "icon": "📊",
-      "category": "Economy & Banking",
-      "date": "2026-11-10",
-      "url": "https://www.livemint.com/opinion/online-views/why-union-budget-2027-28-should-focus-on-resilience-and-reform-11794289531132.html",
-      "reading_time": "1 min read",
-      "tone": "Economic / Analytical",
-      "crux": "To serve India's Viksit Bharat goals, the budget would need to strengthen fiscal credibility, build cushions against shocks and make growth job-rich.",
-      "takeaways": [
-        "To serve India's Viksit Bharat goals, the budget would need to strengthen fiscal credibility, build cushions against shocks and make growth job-rich.",
-        "Here's how the budget can deliver on these priorities.",
-        "Emphasizes vital strategic considerations regarding Why Union Budget 2027-28 should focus on resilience and reform."
-      ],
-      "dimensions": {
-        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to Why Union Budget 2027-28 should focus on resilience and reform.",
-        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
-        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
-        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
-      },
-      "way_forward": [
-        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
-        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
-        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
-      ],
-      "vocabulary": [
-        {
-          "word": "Fiscal",
-          "pos": "Adjective",
-          "definition": "Relating to government revenue, taxes, and public spending",
-          "synonyms": [
-            "monetary",
-            "financial",
-            "budgetary"
-          ],
-          "antonyms": [],
-          "example": "To serve India's Viksit Bharat goals, the budget would need to strengthen fiscal credibility, build cushions against shocks and make growth job-rich."
-        },
-        {
-          "word": "Resilience",
-          "pos": "Noun",
-          "definition": "The capacity to recover quickly from difficulties; systemic toughness",
-          "synonyms": [
-            "toughness",
-            "adaptability",
-            "endurance"
-          ],
-          "antonyms": [
-            "fragility",
-            "vulnerability"
-          ],
-          "example": "Why Union Budget 2027-28 should focus on resilience and reform."
-        },
-        {
-          "word": "Calamitous",
-          "pos": "Adjective",
-          "definition": "Catastrophic or disastrous",
-          "synonyms": [
-            "disastrous",
-            "ruinous",
-            "dire"
-          ],
-          "antonyms": [
-            "beneficial",
-            "advantageous"
-          ],
-          "example": "Policymakers must demonstrate calamitous interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Why Union Budget 2027-28 should focus on resilience and reform', what is the primary meaning of the term 'Fiscal'?",
-        "options": [
-          "Relating to government revenue, taxes, and public spending",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Fiscal' is defined as: Relating to government revenue, taxes, and public spending. Synonyms include monetary, financial, budgetary."
-      },
-      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'Why Union Budget 2027-28 should focus on resilience and reform'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
-      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
-      "content": "To serve India's Viksit Bharat goals, the budget would need to strengthen fiscal credibility, build cushions against shocks and make growth job-rich. Here's how the budget can deliver on these priorities."
-    },
-    {
-      "id": "the-guardian-the-guardian-view-on-david-walliams-allegations-about-abu",
-      "title": "The Guardian view on David Walliams: allegations about abuse of power and sexual misconduct deserve publication",
-      "source": "The Guardian",
-      "source_type": "Newspaper Editorial",
-      "icon": "🌍",
-      "category": "Global Affairs",
-      "date": "2026-11-10",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/10/the-guardian-view-on-david-walliams-allegations-about-abuse-of-power-and-sexual-misconduct-deserve-publication",
-      "reading_time": "1 min read",
-      "tone": "Progressive / Critical",
-      "crux": "The judge took the suicide risk seriously while defending investigative journalism and the right of women to tell their stories The Guardian and ITV News investigation into David Walliams has exposed difficult dilemmas for journalism.",
-      "takeaways": [
-        "The judge took the suicide risk seriously while defending investigative journalism and the right of women to tell their stories The Guardian and ITV News investigation into David Walliams has exposed difficult dilemmas for journalism.",
-        "Some of them told the Guardian that they have lived with the effects of his alleged conduct for years.",
-        "If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here."
-      ],
-      "dimensions": {
-        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
-        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning The Guardian view on David Walliams.",
-        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
-        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Mitigate",
-          "pos": "Verb",
-          "definition": "Make less severe, serious, or painful",
-          "synonyms": [
-            "alleviate",
-            "reduce",
-            "diminish"
-          ],
-          "antonyms": [
-            "aggravate",
-            "intensify"
-          ],
-          "example": "Policymakers must demonstrate mitigate interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Stagnation",
-          "pos": "Noun",
-          "definition": "Prolonged period of little or no growth or progress",
-          "synonyms": [
-            "slump",
-            "downturn",
-            "inactivity"
-          ],
-          "antonyms": [
-            "growth",
-            "boom",
-            "vitality"
-          ],
-          "example": "Policymakers must demonstrate stagnation interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Salient",
-          "pos": "Adjective",
-          "definition": "Most noticeable, prominent, or important",
-          "synonyms": [
-            "striking",
-            "notable",
-            "vital"
-          ],
-          "antonyms": [
-            "minor",
-            "inconsequential"
-          ],
-          "example": "Policymakers must demonstrate salient interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'The Guardian view on David Walliams', what is the primary meaning of the term 'Mitigate'?",
-        "options": [
-          "Make less severe, serious, or painful",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Mitigate' is defined as: Make less severe, serious, or painful. Synonyms include alleviate, reduce, diminish."
-      },
-      "practice_question": "In light of 'The Guardian view on David Walliams', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
-      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
-      "content": "The judge took the suicide risk seriously while defending investigative journalism and the right of women to tell their stories The Guardian and ITV News investigation into David Walliams has exposed difficult dilemmas for journalism. Last week, the high court helped clarify how to navigate them. The court heard that women had described to the Guardian how Mr Walliams, one of Britain’s most successful comedians and children’s authors, used his fame to prey on them for sex when they were young adults or teenagers. Publishing their claims carried a serious risk that Mr Walliams might take his own life. But this is a story of great public interest, and those women deserve to be heard. Some of them told the Guardian that they have lived with the effects of his alleged conduct for years. For months, the Guardian and ITV News weighed concerns for him and his family against the women’s right to tell their stories. Both organisations wanted the court to scrutinise the evidence and rule on publication. If they then decided to proceed, Mr Walliams and his carers would be given time to prepare before publication. Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here . Continue reading..."
-    },
-    {
-      "id": "the-guardian-the-guardian-view-on-rough-sleeping-burnham-s-laudable-ta",
-      "title": "The Guardian view on rough sleeping: Burnham’s laudable target is in danger of being missed",
-      "source": "The Guardian",
-      "source_type": "Newspaper Editorial",
-      "icon": "🌍",
-      "category": "Global Affairs",
-      "date": "2026-11-10",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/10/the-guardian-view-on-rough-sleeping-burnhams-laudable-target-is-in-danger-of-being-missed",
-      "reading_time": "1 min read",
-      "tone": "Progressive / Critical",
-      "crux": "Energetic mayors and councils can help street homeless people to rebuild their lives.",
-      "takeaways": [
-        "Energetic mayors and councils can help street homeless people to rebuild their lives.",
-        "There were 8,748 rough sleepers in England in June, an increase of about 1,000 since January (Wales, Scotland and Northern Ireland collect data separately).",
-        "If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here."
-      ],
-      "dimensions": {
-        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
-        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning The Guardian view on rough sleeping.",
-        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
-        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Complacency",
-          "pos": "Noun",
-          "definition": "A feeling of smug or uncritical self-satisfaction with current conditions",
-          "synonyms": [
-            "smugness",
-            "self-satisfaction",
-            "inertia"
-          ],
-          "antonyms": [
-            "vigilance",
-            "alertness"
-          ],
-          "example": "Policymakers must demonstrate complacency interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Sovereignty",
-          "pos": "Noun",
-          "definition": "Supreme authority; self-governing authority of a state",
-          "synonyms": [
-            "autonomy",
-            "independence",
-            "self-governance"
-          ],
-          "antonyms": [
-            "dependence",
-            "subjugation"
-          ],
-          "example": "Policymakers must demonstrate sovereignty interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Institutional",
-          "pos": "Adjective",
-          "definition": "Relating to an established organization, law, or custom",
-          "synonyms": [
-            "formal",
-            "established",
-            "systemic"
-          ],
-          "antonyms": [
-            "individual",
-            "informal"
-          ],
-          "example": "Policymakers must demonstrate institutional interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'The Guardian view on rough sleeping', what is the primary meaning of the term 'Complacency'?",
-        "options": [
-          "A feeling of smug or uncritical self-satisfaction with current conditions",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Complacency' is defined as: A feeling of smug or uncritical self-satisfaction with current conditions. Synonyms include smugness, self-satisfaction, inertia."
-      },
-      "practice_question": "In light of 'The Guardian view on rough sleeping', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
-      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
-      "content": "Energetic mayors and councils can help street homeless people to rebuild their lives. But the underlying affordability crisis needs tackling too Bringing an end to rough sleeping was among Andy Burnham’s first pledges after entering Downing Street – as it was when he became mayor of Manchester. With temperatures dropping, and frosts expected, winter night shelters across the UK are up and running. But an ongoing acute shortage of suitable housing and the latest tranche of early prisoner releases mean ministers know that the prime minister’s laudable target is in danger of being missed. The official figures are shocking. There were 8,748 rough sleepers in England in June, an increase of about 1,000 since January (Wales, Scotland and Northern Ireland collect data separately). These are among the most vulnerable people in society, both in terms of past experiences and future prospects, including drastically curtailed life expectancy . The complex and sometimes chaotic situations of people who end up on the streets, most of whom are men, mean that helping them is challenging. Family breakdown, substance misuse, mental health difficulties and prison are among the many adverse life experiences that rough sleepers are disproportionately likely to face. Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here . Continue reading..."
-    },
-    {
-      "id": "the-hindu-cracker-conundrum-on-need-for-strict-enforcement-of-cracker",
-      "title": "Cracker conundrum: On need for strict enforcement of cracker ban",
-      "source": "The Hindu",
-      "source_type": "Newspaper Editorial",
-      "icon": "🇮🇳",
-      "category": "Global Affairs",
-      "date": "2026-11-10",
-      "url": "https://www.thehindu.com/opinion/editorial/cracker-conundrum-on-need-for-strict-enforcement-of-cracker-ban/article71683846.ece",
-      "reading_time": "1 min read",
-      "tone": "Balanced / Formal",
-      "crux": "Any regulation of crackers needs strict enforcement at all levels.",
-      "takeaways": [
-        "Any regulation of crackers needs strict enforcement at all levels.",
-        "Emphasizes vital strategic considerations regarding Cracker conundrum: On need for strict enforcement of cracker ban.",
-        "Emphasizes vital strategic considerations regarding Cracker conundrum: On need for strict enforcement of cracker ban."
-      ],
-      "dimensions": {
-        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
-        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning Cracker conundrum.",
-        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
-        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Conundrum",
-          "pos": "Noun",
-          "definition": "A confusing and difficult problem or dilemma",
-          "synonyms": [
-            "dilemma",
-            "puzzle",
-            "quandary"
-          ],
-          "antonyms": [
-            "solution",
-            "clarity"
-          ],
-          "example": "Any regulation of crackers needs strict enforcement at all levels Cracker conundrum: On need for strict enforcement of cracker ban."
-        },
-        {
-          "word": "Conundrum",
-          "pos": "Noun",
-          "definition": "A confusing and difficult problem or dilemma",
-          "synonyms": [
-            "dilemma",
-            "puzzle",
-            "quandary"
-          ],
-          "antonyms": [
-            "solution",
-            "clarity"
-          ],
-          "example": "Policymakers must demonstrate conundrum interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Rigorous",
-          "pos": "Adjective",
-          "definition": "Extremely thorough, exhaustive, and exacting",
-          "synonyms": [
-            "meticulous",
-            "exacting",
-            "stringent"
-          ],
-          "antonyms": [
-            "lax",
-            "careless",
-            "superficial"
-          ],
-          "example": "Policymakers must demonstrate rigorous interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Cracker conundrum', what is the primary meaning of the term 'Conundrum'?",
-        "options": [
-          "A confusing and difficult problem or dilemma",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Conundrum' is defined as: A confusing and difficult problem or dilemma. Synonyms include dilemma, puzzle, quandary."
-      },
-      "practice_question": "In light of 'Cracker conundrum', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
-      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
-      "content": "This editorial analysis examines 'Cracker conundrum: On need for strict enforcement of cracker ban', published in The Hindu. The piece delves into key structural challenges and emerging trends within the Global Affairs domain. Readers are advised to study the critical takeaways, 360-degree analytical dimensions, and vocabulary definitions highlighted in this digest to enrich analytical comprehension and essay writing skills."
-    },
-    {
-      "id": "the-hindu-point-of-no-return-on-israel-s-next-government",
-      "title": "Point of no return: On Israel’s next government",
-      "source": "The Hindu",
-      "source_type": "Newspaper Editorial",
-      "icon": "🇮🇳",
-      "category": "Global Affairs",
-      "date": "2026-11-10",
-      "url": "https://www.thehindu.com/opinion/editorial/point-of-no-return-on-israels-next-government/article71683836.ece",
-      "reading_time": "1 min read",
-      "tone": "Balanced / Formal",
-      "crux": "Without peace, Israel risks descending into chaos.",
-      "takeaways": [
-        "Without peace, Israel risks descending into chaos.",
-        "Emphasizes vital strategic considerations regarding Point of no return: On Israel’s next government.",
-        "Emphasizes vital strategic considerations regarding Point of no return: On Israel’s next government."
-      ],
-      "dimensions": {
-        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
-        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning Point of no return.",
-        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
-        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Institutional",
-          "pos": "Adjective",
-          "definition": "Relating to an established organization, law, or custom",
-          "synonyms": [
-            "formal",
-            "established",
-            "systemic"
-          ],
-          "antonyms": [
-            "individual",
-            "informal"
-          ],
-          "example": "Policymakers must demonstrate institutional interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Ameliorate",
-          "pos": "Verb",
-          "definition": "To make something bad or unsatisfactory better",
-          "synonyms": [
-            "improve",
-            "enhance",
-            "better"
-          ],
-          "antonyms": [
-            "worsen",
-            "deteriorate"
-          ],
-          "example": "Policymakers must demonstrate ameliorate interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Bipartisan",
-          "pos": "Adjective",
-          "definition": "Involving agreement or cooperation between opposing political parties",
-          "synonyms": [
-            "two-party",
-            "coalition",
-            "non-partisan"
-          ],
-          "antonyms": [
-            "partisan",
-            "sectarian"
-          ],
-          "example": "Policymakers must demonstrate bipartisan interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Point of no return', what is the primary meaning of the term 'Institutional'?",
-        "options": [
-          "Relating to an established organization, law, or custom",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Institutional' is defined as: Relating to an established organization, law, or custom. Synonyms include formal, established, systemic."
-      },
-      "practice_question": "In light of 'Point of no return', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
-      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
-      "content": "This editorial analysis examines 'Point of no return: On Israel’s next government', published in The Hindu. The piece delves into key structural challenges and emerging trends within the Global Affairs domain. Readers are advised to study the critical takeaways, 360-degree analytical dimensions, and vocabulary definitions highlighted in this digest to enrich analytical comprehension and essay writing skills."
-    },
-    {
-      "id": "livemint-energy-security-the-world-needs-a-better-way-than-doubling-do",
-      "title": "Energy security: The world needs a better way than doubling down on fossil fuels or trading one dependency for another",
-      "source": "LiveMint",
-      "source_type": "Newspaper Editorial",
-      "icon": "📊",
-      "category": "Economy & Banking",
-      "date": "2026-11-10",
-      "url": "https://www.livemint.com/opinion/online-views/cop31-the-world-needs-a-new-approach-to-energy-security-fossil-fuels-electrification-lithium-renewables-11794289418415.html",
-      "reading_time": "1 min read",
-      "tone": "Economic / Analytical",
-      "crux": "A world that responds to every fossil-fuel shock by securing more oil and gas is condemned to repeat the same vulnerability.",
-      "takeaways": [
-        "A world that responds to every fossil-fuel shock by securing more oil and gas is condemned to repeat the same vulnerability.",
-        "COP31 in Türkiye has an opportunity to make global and bilateral cooperation towards electrification a shared objective.",
-        "Emphasizes vital strategic considerations regarding Energy security: The world needs a better way than doubling down on fossil fuels or trading one dependency for another."
-      ],
-      "dimensions": {
-        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to Energy security.",
-        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
-        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
-        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
-      },
-      "way_forward": [
-        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
-        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
-        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
-      ],
-      "vocabulary": [
-        {
-          "word": "Equilibrium",
-          "pos": "Noun",
-          "definition": "A state in which opposing forces or influences are balanced",
-          "synonyms": [
-            "balance",
-            "symmetry",
-            "stability"
-          ],
-          "antonyms": [
-            "imbalance",
-            "instability"
-          ],
-          "example": "Policymakers must demonstrate equilibrium interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Pragmatic",
-          "pos": "Adjective",
-          "definition": "Dealing with things sensibly and realistically based on practical considerations",
-          "synonyms": [
-            "practical",
-            "sensible",
-            "hardheaded"
-          ],
-          "antonyms": [
-            "idealistic",
-            "impractical"
-          ],
-          "example": "Policymakers must demonstrate pragmatic interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Paradigm",
-          "pos": "Noun",
-          "definition": "A typical example or pattern of something; a framework of ideas",
-          "synonyms": [
-            "model",
-            "archetype",
-            "framework"
-          ],
-          "antonyms": [],
-          "example": "Policymakers must demonstrate paradigm interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Energy security', what is the primary meaning of the term 'Equilibrium'?",
-        "options": [
-          "A state in which opposing forces or influences are balanced",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Equilibrium' is defined as: A state in which opposing forces or influences are balanced. Synonyms include balance, symmetry, stability."
-      },
-      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'Energy security'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
-      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
-      "content": "A world that responds to every fossil-fuel shock by securing more oil and gas is condemned to repeat the same vulnerability. COP31 in Türkiye has an opportunity to make global and bilateral cooperation towards electrification a shared objective."
-    },
-    {
-      "id": "livemint-us-jobs-report-why-economists-can-t-seem-to-predict-it-correc",
-      "title": "US jobs report: Why economists can't seem to predict it correctly",
-      "source": "LiveMint",
-      "source_type": "Newspaper Editorial",
-      "icon": "📊",
-      "category": "Global Affairs",
-      "date": "2026-11-10",
-      "url": "https://www.livemint.com/opinion/online-views/us-jobs-report-why-economists-cant-seem-to-predict-it-correctly-11794289296633.html",
-      "reading_time": "1 min read",
-      "tone": "Economic / Analytical",
-      "crux": "It's neither a government conspiracy to manipulate data nor forecaster incompetence, but largely the result of the decision to forgo investment in US statistics agencies.",
-      "takeaways": [
-        "It's neither a government conspiracy to manipulate data nor forecaster incompetence, but largely the result of the decision to forgo investment in US statistics agencies.",
-        "They were long considered the world’s gold standard, but have lately been forced to do their best with shrinking resources.",
-        "Emphasizes vital strategic considerations regarding US jobs report: Why economists can't seem to predict it correctly."
-      ],
-      "dimensions": {
-        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
-        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning US jobs report.",
-        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
-        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Ameliorate",
-          "pos": "Verb",
-          "definition": "To make something bad or unsatisfactory better",
-          "synonyms": [
-            "improve",
-            "enhance",
-            "better"
-          ],
-          "antonyms": [
-            "worsen",
-            "deteriorate"
-          ],
-          "example": "Policymakers must demonstrate ameliorate interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Bipartisan",
-          "pos": "Adjective",
-          "definition": "Involving agreement or cooperation between opposing political parties",
-          "synonyms": [
-            "two-party",
-            "coalition",
-            "non-partisan"
-          ],
-          "antonyms": [
-            "partisan",
-            "sectarian"
-          ],
-          "example": "Policymakers must demonstrate bipartisan interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Ubiquitous",
-          "pos": "Adjective",
-          "definition": "Present, appearing, or found everywhere",
-          "synonyms": [
-            "omnipresent",
-            "pervasive",
-            "everywhere"
-          ],
-          "antonyms": [
-            "rare",
-            "scarce"
-          ],
-          "example": "Policymakers must demonstrate ubiquitous interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'US jobs report', what is the primary meaning of the term 'Ameliorate'?",
-        "options": [
-          "To make something bad or unsatisfactory better",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Ameliorate' is defined as: To make something bad or unsatisfactory better. Synonyms include improve, enhance, better."
-      },
-      "practice_question": "In light of 'US jobs report', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
-      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
-      "content": "It's neither a government conspiracy to manipulate data nor forecaster incompetence, but largely the result of the decision to forgo investment in US statistics agencies. They were long considered the world’s gold standard, but have lately been forced to do their best with shrinking resources."
-    },
-    {
-      "id": "livemint-beyond-the-gateway-west-bengal-has-the-products-but-needs-an",
-      "title": "Beyond the gateway: West Bengal has the products, but needs an export strategy",
-      "source": "LiveMint",
-      "source_type": "Newspaper Editorial",
-      "icon": "📊",
-      "category": "Economy & Banking",
-      "date": "2026-11-10",
-      "url": "https://www.livemint.com/opinion/online-views/west-bengal-export-policy-goods-export-niti-aayog-11794213193794.html",
-      "reading_time": "1 min read",
-      "tone": "Economic / Analytical",
-      "crux": "With exports lagging behind both their past levels and national growth, West Bengal needs to turn existing strengths into reliable export systems.",
-      "takeaways": [
-        "With exports lagging behind both their past levels and national growth, West Bengal needs to turn existing strengths into reliable export systems.",
-        "Emphasizes vital strategic considerations regarding Beyond the gateway: West Bengal has the products, but needs an export strategy.",
-        "Emphasizes vital strategic considerations regarding Beyond the gateway: West Bengal has the products, but needs an export strategy."
-      ],
-      "dimensions": {
-        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to Beyond the gateway.",
-        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
-        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
-        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
-      },
-      "way_forward": [
-        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
-        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
-        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
-      ],
-      "vocabulary": [
-        {
-          "word": "Equitable",
-          "pos": "Adjective",
-          "definition": "Fair, impartial, and just to all parties",
-          "synonyms": [
-            "fair",
-            "just",
-            "unbiased"
-          ],
-          "antonyms": [
-            "unfair",
-            "inequitable",
-            "biased"
-          ],
-          "example": "Policymakers must demonstrate equitable interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Ostensible",
-          "pos": "Adjective",
-          "definition": "Stated or appearing to be true, but not necessarily so",
-          "synonyms": [
-            "apparent",
-            "superficial",
-            "professed"
-          ],
-          "antonyms": [
-            "genuine",
-            "actual"
-          ],
-          "example": "Policymakers must demonstrate ostensible interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Tenuous",
-          "pos": "Adjective",
-          "definition": "Very weak or slight; insubstantial",
-          "synonyms": [
-            "flimsy",
-            "fragile",
-            "shaky"
-          ],
-          "antonyms": [
-            "strong",
-            "robust",
-            "firm"
-          ],
-          "example": "Policymakers must demonstrate tenuous interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Beyond the gateway', what is the primary meaning of the term 'Equitable'?",
-        "options": [
-          "Fair, impartial, and just to all parties",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Equitable' is defined as: Fair, impartial, and just to all parties. Synonyms include fair, just, unbiased."
-      },
-      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'Beyond the gateway'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
-      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
-      "content": "With exports lagging behind both their past levels and national growth, West Bengal needs to turn existing strengths into reliable export systems.&nbsp;"
-    },
-    {
-      "id": "livemint-how-india-s-banking-system-will-gain-from-empowered-public-se",
-      "title": "How India's banking system will gain from empowered public sector banks",
-      "source": "LiveMint",
-      "source_type": "Newspaper Editorial",
-      "icon": "📊",
-      "category": "Economy & Banking",
-      "date": "2026-11-10",
-      "url": "https://www.livemint.com/opinion/online-views/how-indias-banking-system-will-gain-from-empowered-public-sector-banks-11794236449712.html",
-      "reading_time": "1 min read",
-      "tone": "Economic / Analytical",
-      "crux": "Till the time India had a large unbanked population, state-owned banks had an important role to play in financial inclusion.",
-      "takeaways": [
-        "Till the time India had a large unbanked population, state-owned banks had an important role to play in financial inclusion.",
-        "However, today's system will be better served once the Union government lowers its stakes in state-owned banks, and provides them greater agency.",
-        "Emphasizes vital strategic considerations regarding How India's banking system will gain from empowered public sector banks."
-      ],
-      "dimensions": {
-        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to How India's banking system will gain from empowered public sector banks.",
-        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
-        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
-        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
-      },
-      "way_forward": [
-        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
-        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
-        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
-      ],
-      "vocabulary": [
-        {
-          "word": "Mitigate",
-          "pos": "Verb",
-          "definition": "Make less severe, serious, or painful",
-          "synonyms": [
-            "alleviate",
-            "reduce",
-            "diminish"
-          ],
-          "antonyms": [
-            "aggravate",
-            "intensify"
-          ],
-          "example": "Policymakers must demonstrate mitigate interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Stagnation",
-          "pos": "Noun",
-          "definition": "Prolonged period of little or no growth or progress",
-          "synonyms": [
-            "slump",
-            "downturn",
-            "inactivity"
-          ],
-          "antonyms": [
-            "growth",
-            "boom",
-            "vitality"
-          ],
-          "example": "Policymakers must demonstrate stagnation interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Salient",
-          "pos": "Adjective",
-          "definition": "Most noticeable, prominent, or important",
-          "synonyms": [
-            "striking",
-            "notable",
-            "vital"
-          ],
-          "antonyms": [
-            "minor",
-            "inconsequential"
-          ],
-          "example": "Policymakers must demonstrate salient interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'How India's banking system will gain from empowered public sector banks', what is the primary meaning of the term 'Mitigate'?",
-        "options": [
-          "Make less severe, serious, or painful",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Mitigate' is defined as: Make less severe, serious, or painful. Synonyms include alleviate, reduce, diminish."
-      },
-      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'How India's banking system will gain from empowered public sector banks'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
-      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
-      "content": "Till the time India had a large unbanked population, state-owned banks had an important role to play in financial inclusion. However, today's system will be better served once the Union government lowers its stakes in state-owned banks, and provides them greater agency."
-    },
-    {
-      "id": "livemint-mint-quick-edit-energy-insecurity-india-must-come-up-with-a-c",
-      "title": "Mint Quick Edit | Energy insecurity: India must come up with a calibrated strategy to shield itself from vulnerabilities",
-      "source": "LiveMint",
-      "source_type": "Newspaper Editorial",
-      "icon": "📊",
-      "category": "Global Affairs",
-      "date": "2026-11-10",
-      "url": "https://www.livemint.com/opinion/online-views/mint-quick-edit-energy-insecurity-india-calibrated-strategy-shield-itself-from-vulnerabilities-11794237500063.html",
-      "reading_time": "1 min read",
-      "tone": "Economic / Analytical",
-      "crux": "Ethanol blending has once again come under the scanner, but while claims of excessive blending deserve scrutiny, the more pressing concern is building political consensus beyond state-Centre squabbles to secure the country's energy supply.",
-      "takeaways": [
-        "Ethanol blending has once again come under the scanner, but while claims of excessive blending deserve scrutiny, the more pressing concern is building political consensus beyond state-Centre squabbles to secure the country's energy supply.",
-        "Emphasizes vital strategic considerations regarding Mint Quick Edit | Energy insecurity: India must come up with a calibrated strategy to shield itself from vulnerabilities.",
-        "Emphasizes vital strategic considerations regarding Mint Quick Edit | Energy insecurity: India must come up with a calibrated strategy to shield itself from vulnerabilities."
-      ],
-      "dimensions": {
-        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
-        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning Mint Quick Edit.",
-        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
-        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Scrutiny",
-          "pos": "Noun",
-          "definition": "Critical observation or thorough examination",
-          "synonyms": [
-            "inspection",
-            "examination",
-            "audit"
-          ],
-          "antonyms": [
-            "neglect",
-            "glance"
-          ],
-          "example": "Ethanol blending has once again come under the scanner, but while claims of excessive blending deserve scrutiny, the more pressing concern is building political consensus beyond state-Centre squabbles to secure the country's energy supply."
-        },
-        {
-          "word": "Consensus",
-          "pos": "Noun",
-          "definition": "A general agreement among a group of people",
-          "synonyms": [
-            "accord",
-            "harmony",
-            "unity"
-          ],
-          "antonyms": [
-            "discord",
-            "disagreement"
-          ],
-          "example": "Ethanol blending has once again come under the scanner, but while claims of excessive blending deserve scrutiny, the more pressing concern is building political consensus beyond state-Centre squabbles to secure the country's energy supply."
-        },
-        {
-          "word": "Salient",
-          "pos": "Adjective",
-          "definition": "Most noticeable, prominent, or important",
-          "synonyms": [
-            "striking",
-            "notable",
-            "vital"
-          ],
-          "antonyms": [
-            "minor",
-            "inconsequential"
-          ],
-          "example": "Policymakers must demonstrate salient interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Mint Quick Edit', what is the primary meaning of the term 'Scrutiny'?",
-        "options": [
-          "Critical observation or thorough examination",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Scrutiny' is defined as: Critical observation or thorough examination. Synonyms include inspection, examination, audit."
-      },
-      "practice_question": "In light of 'Mint Quick Edit', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
-      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
-      "content": "Ethanol blending has once again come under the scanner, but while claims of excessive blending deserve scrutiny, the more pressing concern is building political consensus beyond state-Centre squabbles to secure the country's energy supply."
-    },
-    {
-      "id": "livemint-india-has-delivered-the-evidence-cop31-must-make-clean-capita",
-      "title": "India has delivered the evidence; COP31 must make clean capital cheaper",
-      "source": "LiveMint",
-      "source_type": "Newspaper Editorial",
-      "icon": "📊",
-      "category": "Global Affairs",
-      "date": "2026-11-10",
-      "url": "https://www.livemint.com/opinion/online-views/india-clean-energy-targets-renewables-cop31-global-capital-carbon-footprint-11793958470245.html",
-      "reading_time": "1 min read",
-      "tone": "Economic / Analytical",
-      "crux": "India has already beaten its 2030 clean energy targets, but scaling up round-the-clock renewables will require COP31 to deliver cheaper global capital and lower risk premiums.",
-      "takeaways": [
-        "India has already beaten its 2030 clean energy targets, but scaling up round-the-clock renewables will require COP31 to deliver cheaper global capital and lower risk premiums.",
-        "Emphasizes vital strategic considerations regarding India has delivered the evidence; COP31 must make clean capital cheaper.",
-        "Emphasizes vital strategic considerations regarding India has delivered the evidence; COP31 must make clean capital cheaper."
-      ],
-      "dimensions": {
-        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
-        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning India has delivered the evidence; COP31 must make clean capital cheaper.",
-        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
-        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Contentious",
-          "pos": "Adjective",
-          "definition": "Causing or likely to cause an argument; controversial",
-          "synonyms": [
-            "disputed",
-            "controversial",
-            "debated"
-          ],
-          "antonyms": [
-            "uncontroversial",
-            "peaceful"
-          ],
-          "example": "Policymakers must demonstrate contentious interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Fiscal",
-          "pos": "Adjective",
-          "definition": "Relating to government revenue, taxes, and public spending",
-          "synonyms": [
-            "monetary",
-            "financial",
-            "budgetary"
-          ],
-          "antonyms": [],
-          "example": "Policymakers must demonstrate fiscal interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Mitigate",
-          "pos": "Verb",
-          "definition": "Make less severe, serious, or painful",
-          "synonyms": [
-            "alleviate",
-            "reduce",
-            "diminish"
-          ],
-          "antonyms": [
-            "aggravate",
-            "intensify"
-          ],
-          "example": "Policymakers must demonstrate mitigate interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'India has delivered the evidence; COP31 must make clean capital cheaper', what is the primary meaning of the term 'Contentious'?",
-        "options": [
-          "Causing or likely to cause an argument; controversial",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Contentious' is defined as: Causing or likely to cause an argument; controversial. Synonyms include disputed, controversial, debated."
-      },
-      "practice_question": "In light of 'India has delivered the evidence; COP31 must make clean capital cheaper', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
-      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
-      "content": "India has already beaten its 2030 clean energy targets, but scaling up round-the-clock renewables will require COP31 to deliver cheaper global capital and lower risk premiums."
-    },
-    {
-      "id": "nature-research-he-spent-a-year-on-mars-nasa-science-officer-emerges-f",
-      "title": "He spent a year on ‘Mars’: NASA science officer emerges from mock mission",
-      "source": "Nature Research",
-      "source_type": "Research Journal",
-      "icon": "🔬",
-      "category": "Science & Tech Digest",
-      "date": "2026-11-10",
-      "url": "https://www.nature.com/articles/d41586-026-03588-w",
-      "reading_time": "1 min read",
-      "tone": "Scientific / Peer-Reviewed",
-      "crux": "Nature, Published online: 09 November 2026; doi:10.",
-      "takeaways": [
-        "Nature, Published online: 09 November 2026; doi:10.",
-        "1038/d41586-026-03588-w Engineer Matthew Montgomery, who just finished a 378-day simulated Mars mission, talks about what it was like to be out of contact with the rest of humanity for a two-week blackout.",
-        "Emphasizes vital strategic considerations regarding He spent a year on ‘Mars’: NASA science officer emerges from mock mission."
-      ],
-      "dimensions": {
-        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
-        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around He spent a year on ‘Mars’.",
-        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
-        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
-      },
-      "way_forward": [
-        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
-        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
-        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
-      ],
-      "vocabulary": [
-        {
-          "word": "Ubiquitous",
-          "pos": "Adjective",
-          "definition": "Present, appearing, or found everywhere",
-          "synonyms": [
-            "omnipresent",
-            "pervasive",
-            "everywhere"
-          ],
-          "antonyms": [
-            "rare",
-            "scarce"
-          ],
-          "example": "Policymakers must demonstrate ubiquitous interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Equitable",
-          "pos": "Adjective",
-          "definition": "Fair, impartial, and just to all parties",
-          "synonyms": [
-            "fair",
-            "just",
-            "unbiased"
-          ],
-          "antonyms": [
-            "unfair",
-            "inequitable",
-            "biased"
-          ],
-          "example": "Policymakers must demonstrate equitable interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Ostensible",
-          "pos": "Adjective",
-          "definition": "Stated or appearing to be true, but not necessarily so",
-          "synonyms": [
-            "apparent",
-            "superficial",
-            "professed"
-          ],
-          "antonyms": [
-            "genuine",
-            "actual"
-          ],
-          "example": "Policymakers must demonstrate ostensible interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'He spent a year on ‘Mars’', what is the primary meaning of the term 'Ubiquitous'?",
-        "options": [
-          "Present, appearing, or found everywhere",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Ubiquitous' is defined as: Present, appearing, or found everywhere. Synonyms include omnipresent, pervasive, everywhere."
-      },
-      "practice_question": "Critically assess how recent advancements in 'He spent a year on ‘Mars’' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
-      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
-      "content": "Nature, Published online: 09 November 2026; doi:10.1038/d41586-026-03588-w Engineer Matthew Montgomery, who just finished a 378-day simulated Mars mission, talks about what it was like to be out of contact with the rest of humanity for a two-week blackout."
-    },
-    {
-      "id": "nature-research-the-super-el-ni-o-is-more-than-a-climate-shock-it-s-a",
-      "title": "The super El Niño is more than a climate shock – it’s a health one, too",
-      "source": "Nature Research",
-      "source_type": "Research Journal",
-      "icon": "🔬",
-      "category": "Environment & Climate",
-      "date": "2026-11-10",
-      "url": "https://www.nature.com/articles/d41586-026-03628-5",
-      "reading_time": "1 min read",
-      "tone": "Scientific / Peer-Reviewed",
-      "crux": "Nature, Published online: 09 November 2026; doi:10.",
-      "takeaways": [
-        "Nature, Published online: 09 November 2026; doi:10.",
-        "1038/d41586-026-03628-5 Food shortages and disease outbreaks are to be expected and need to be addressed together.",
-        "Emphasizes vital strategic considerations regarding The super El Niño is more than a climate shock – it’s a health one, too."
-      ],
-      "dimensions": {
-        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
-        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning The super El Niño is more than a climate shock – it’s a health one, too.",
-        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
-        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Salient",
-          "pos": "Adjective",
-          "definition": "Most noticeable, prominent, or important",
-          "synonyms": [
-            "striking",
-            "notable",
-            "vital"
-          ],
-          "antonyms": [
-            "minor",
-            "inconsequential"
-          ],
-          "example": "Policymakers must demonstrate salient interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Scrutiny",
-          "pos": "Noun",
-          "definition": "Critical observation or thorough examination",
-          "synonyms": [
-            "inspection",
-            "examination",
-            "audit"
-          ],
-          "antonyms": [
-            "neglect",
-            "glance"
-          ],
-          "example": "Policymakers must demonstrate scrutiny interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Judicious",
-          "pos": "Adjective",
-          "definition": "Having, showing, or done with good judgment or sense",
-          "synonyms": [
-            "prudent",
-            "wise",
-            "discreet"
-          ],
-          "antonyms": [
-            "foolish",
-            "imprudent",
-            "rash"
-          ],
-          "example": "Policymakers must demonstrate judicious interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'The super El Niño is more than a climate shock – it’s a health one, too', what is the primary meaning of the term 'Salient'?",
-        "options": [
-          "Most noticeable, prominent, or important",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Salient' is defined as: Most noticeable, prominent, or important. Synonyms include striking, notable, vital."
-      },
-      "practice_question": "Discuss the core constitutional, legal, and administrative dimensions highlighted in 'The super El Niño is more than a climate shock – it’s a health one, too'. What institutional mechanisms are imperative to ensure democratic accountability?",
-      "relevance_tag": "GS Paper 2: Governance, Constitution & Public Policy",
-      "content": "Nature, Published online: 09 November 2026; doi:10.1038/d41586-026-03628-5 Food shortages and disease outbreaks are to be expected and need to be addressed together."
-    },
-    {
-      "id": "nature-research-how-to-make-failure-your-friend-and-teacher-in-science",
-      "title": "How to make failure your friend and teacher in science",
-      "source": "Nature Research",
-      "source_type": "Research Journal",
-      "icon": "🔬",
-      "category": "Tech & AI Research",
-      "date": "2026-11-10",
-      "url": "https://www.nature.com/articles/d41586-026-03654-3",
-      "reading_time": "1 min read",
-      "tone": "Scientific / Peer-Reviewed",
-      "crux": "Nature, Published online: 09 November 2026; doi:10.",
-      "takeaways": [
-        "Nature, Published online: 09 November 2026; doi:10.",
-        "1038/d41586-026-03654-3 Apprentices develop expertise after doing monotonous tasks repeatedly and learning from their mistakes.",
-        "Scientists are no different, argues Ruth Morgan."
-      ],
-      "dimensions": {
-        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
-        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around How to make failure your friend and teacher in science.",
-        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
-        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
-      },
-      "way_forward": [
-        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
-        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
-        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
-      ],
-      "vocabulary": [
-        {
-          "word": "Fiscal",
-          "pos": "Adjective",
-          "definition": "Relating to government revenue, taxes, and public spending",
-          "synonyms": [
-            "monetary",
-            "financial",
-            "budgetary"
-          ],
-          "antonyms": [],
-          "example": "Policymakers must demonstrate fiscal interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Mitigate",
-          "pos": "Verb",
-          "definition": "Make less severe, serious, or painful",
-          "synonyms": [
-            "alleviate",
-            "reduce",
-            "diminish"
-          ],
-          "antonyms": [
-            "aggravate",
-            "intensify"
-          ],
-          "example": "Policymakers must demonstrate mitigate interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Stagnation",
-          "pos": "Noun",
-          "definition": "Prolonged period of little or no growth or progress",
-          "synonyms": [
-            "slump",
-            "downturn",
-            "inactivity"
-          ],
-          "antonyms": [
-            "growth",
-            "boom",
-            "vitality"
-          ],
-          "example": "Policymakers must demonstrate stagnation interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'How to make failure your friend and teacher in science', what is the primary meaning of the term 'Fiscal'?",
-        "options": [
-          "Relating to government revenue, taxes, and public spending",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Fiscal' is defined as: Relating to government revenue, taxes, and public spending. Synonyms include monetary, financial, budgetary."
-      },
-      "practice_question": "Critically assess how recent advancements in 'How to make failure your friend and teacher in science' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
-      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
-      "content": "Nature, Published online: 09 November 2026; doi:10.1038/d41586-026-03654-3 Apprentices develop expertise after doing monotonous tasks repeatedly and learning from their mistakes. Scientists are no different, argues Ruth Morgan."
-    },
-    {
-      "id": "nature-research-carlo-rovelli-says-fundamental-physics-is-overrated",
-      "title": "Carlo Rovelli says fundamental physics is overrated",
-      "source": "Nature Research",
-      "source_type": "Research Journal",
-      "icon": "🔬",
-      "category": "Global Affairs",
-      "date": "2026-11-10",
-      "url": "https://www.nature.com/articles/d41586-026-03626-7",
-      "reading_time": "1 min read",
-      "tone": "Scientific / Peer-Reviewed",
-      "crux": "Nature, Published online: 09 November 2026; doi:10.",
-      "takeaways": [
-        "Nature, Published online: 09 November 2026; doi:10.",
-        "1038/d41586-026-03626-7 The theoretical physicist unpacks the need for more humility in science and whether artificial intelligence could ever become conscious.",
-        "Emphasizes vital strategic considerations regarding Carlo Rovelli says fundamental physics is overrated."
-      ],
-      "dimensions": {
-        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
-        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning Carlo Rovelli says fundamental physics is overrated.",
-        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
-        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Imperative",
-          "pos": "Adjective / Noun",
-          "definition": "Of vital importance; crucial or an essential priority",
-          "synonyms": [
-            "vital",
-            "essential",
-            "crucial"
-          ],
-          "antonyms": [
-            "optional",
-            "negligible"
-          ],
-          "example": "Policymakers must demonstrate imperative interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Complacency",
-          "pos": "Noun",
-          "definition": "A feeling of smug or uncritical self-satisfaction with current conditions",
-          "synonyms": [
-            "smugness",
-            "self-satisfaction",
-            "inertia"
-          ],
-          "antonyms": [
-            "vigilance",
-            "alertness"
-          ],
-          "example": "Policymakers must demonstrate complacency interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Sovereignty",
-          "pos": "Noun",
-          "definition": "Supreme authority; self-governing authority of a state",
-          "synonyms": [
-            "autonomy",
-            "independence",
-            "self-governance"
-          ],
-          "antonyms": [
-            "dependence",
-            "subjugation"
-          ],
-          "example": "Policymakers must demonstrate sovereignty interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Carlo Rovelli says fundamental physics is overrated', what is the primary meaning of the term 'Imperative'?",
-        "options": [
-          "Of vital importance; crucial or an essential priority",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Imperative' is defined as: Of vital importance; crucial or an essential priority. Synonyms include vital, essential, crucial."
-      },
-      "practice_question": "In light of 'Carlo Rovelli says fundamental physics is overrated', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
-      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
-      "content": "Nature, Published online: 09 November 2026; doi:10.1038/d41586-026-03626-7 The theoretical physicist unpacks the need for more humility in science and whether artificial intelligence could ever become conscious."
-    },
-    {
-      "id": "nature-research-author-correction-histone-h3-trimethylation-at-lysine",
-      "title": "Author Correction: Histone H3 trimethylation at lysine 36 guides m 6 A RNA modification co-transcriptionally",
-      "source": "Nature Research",
-      "source_type": "Research Journal",
-      "icon": "🔬",
-      "category": "Science & Tech Digest",
-      "date": "2026-11-10",
-      "url": "https://www.nature.com/articles/s41586-026-11375-w",
-      "reading_time": "1 min read",
-      "tone": "Scientific / Peer-Reviewed",
-      "crux": "Nature, Published online: 09 November 2026; doi:10.",
-      "takeaways": [
-        "Nature, Published online: 09 November 2026; doi:10.",
-        "1038/s41586-026-11375-w Author Correction: Histone H3 trimethylation at lysine 36 guides m 6 A RNA modification co-transcriptionally.",
-        "Emphasizes vital strategic considerations regarding Author Correction: Histone H3 trimethylation at lysine 36 guides m 6 A RNA modification co-transcriptionally."
-      ],
-      "dimensions": {
-        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
-        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around Author Correction.",
-        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
-        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
-      },
-      "way_forward": [
-        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
-        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
-        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
-      ],
-      "vocabulary": [
-        {
-          "word": "Paradigm",
-          "pos": "Noun",
-          "definition": "A typical example or pattern of something; a framework of ideas",
-          "synonyms": [
-            "model",
-            "archetype",
-            "framework"
-          ],
-          "antonyms": [],
-          "example": "Policymakers must demonstrate paradigm interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Conundrum",
-          "pos": "Noun",
-          "definition": "A confusing and difficult problem or dilemma",
-          "synonyms": [
-            "dilemma",
-            "puzzle",
-            "quandary"
-          ],
-          "antonyms": [
-            "solution",
-            "clarity"
-          ],
-          "example": "Policymakers must demonstrate conundrum interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Rigorous",
-          "pos": "Adjective",
-          "definition": "Extremely thorough, exhaustive, and exacting",
-          "synonyms": [
-            "meticulous",
-            "exacting",
-            "stringent"
-          ],
-          "antonyms": [
-            "lax",
-            "careless",
-            "superficial"
-          ],
-          "example": "Policymakers must demonstrate rigorous interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Author Correction', what is the primary meaning of the term 'Paradigm'?",
-        "options": [
-          "A typical example or pattern of something; a framework of ideas",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Paradigm' is defined as: A typical example or pattern of something; a framework of ideas. Synonyms include model, archetype, framework."
-      },
-      "practice_question": "Critically assess how recent advancements in 'Author Correction' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
-      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
-      "content": "Nature, Published online: 09 November 2026; doi:10.1038/s41586-026-11375-w Author Correction: Histone H3 trimethylation at lysine 36 guides m 6 A RNA modification co-transcriptionally"
     }
   ]
 }
