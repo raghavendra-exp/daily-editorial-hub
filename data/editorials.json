@@ -1,7 +1,459 @@
 {
-  "last_updated": "2027-01-01 07:57:39 UTC",
+  "last_updated": "2027-01-02 07:36:57 UTC",
   "total_articles": 1000,
   "articles": [
+    {
+      "id": "the-hindu-deadly-slide-on-the-avalanches-in-kashmir",
+      "title": "Deadly slide: On the avalanches in Kashmir",
+      "source": "The Hindu",
+      "source_type": "Newspaper Editorial",
+      "icon": "🇮🇳",
+      "category": "National Affairs",
+      "date": "2027-01-02",
+      "url": "https://www.thehindu.com/opinion/editorial/deadly-slide-on-the-avalanches-in-kashmir/article71880531.ece",
+      "reading_time": "1 min read",
+      "tone": "Balanced / Formal",
+      "crux": "Early warning systems are indispensable in high-altitude zones.",
+      "takeaways": [
+        "Early warning systems are indispensable in high-altitude zones.",
+        "Emphasizes vital strategic considerations regarding Deadly slide: On the avalanches in Kashmir.",
+        "Emphasizes vital strategic considerations regarding Deadly slide: On the avalanches in Kashmir."
+      ],
+      "dimensions": {
+        "economic": "Fiscal federalism considerations and public expenditure priorities necessary to support statutory mandates.",
+        "governance": "Checks and balances between executive action and legislative oversight, ensuring constitutional fidelity in Deadly slide.",
+        "social": "Protection of fundamental civil liberties, citizen-centric administrative delivery, and participatory democracy.",
+        "global": "Upholding international democratic norms, human rights treaties, and global governance rankings."
+      },
+      "way_forward": [
+        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
+        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
+        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
+      ],
+      "vocabulary": [
+        {
+          "word": "Salient",
+          "pos": "Adjective",
+          "definition": "Most noticeable, prominent, or important",
+          "synonyms": [
+            "striking",
+            "notable",
+            "vital"
+          ],
+          "antonyms": [
+            "minor",
+            "inconsequential"
+          ],
+          "example": "Policymakers must demonstrate salient interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Scrutiny",
+          "pos": "Noun",
+          "definition": "Critical observation or thorough examination",
+          "synonyms": [
+            "inspection",
+            "examination",
+            "audit"
+          ],
+          "antonyms": [
+            "neglect",
+            "glance"
+          ],
+          "example": "Policymakers must demonstrate scrutiny interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Judicious",
+          "pos": "Adjective",
+          "definition": "Having, showing, or done with good judgment or sense",
+          "synonyms": [
+            "prudent",
+            "wise",
+            "discreet"
+          ],
+          "antonyms": [
+            "foolish",
+            "imprudent",
+            "rash"
+          ],
+          "example": "Policymakers must demonstrate judicious interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Deadly slide', what is the primary meaning of the term 'Salient'?",
+        "options": [
+          "Most noticeable, prominent, or important",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Salient' is defined as: Most noticeable, prominent, or important. Synonyms include striking, notable, vital."
+      },
+      "practice_question": "Discuss the core constitutional, legal, and administrative dimensions highlighted in 'Deadly slide'. What institutional mechanisms are imperative to ensure democratic accountability?",
+      "relevance_tag": "GS Paper 2: Governance, Constitution & Public Policy",
+      "content": "This editorial analysis examines 'Deadly slide: On the avalanches in Kashmir', published in The Hindu. The piece delves into key structural challenges and emerging trends within the National Affairs domain. Readers are advised to study the critical takeaways, 360-degree analytical dimensions, and vocabulary definitions highlighted in this digest to enrich analytical comprehension and essay writing skills."
+    },
+    {
+      "id": "the-hindu-confront-the-bully-on-the-u-s-attack-on-cuba",
+      "title": "Confront the bully: On the U.S. attack on Cuba",
+      "source": "The Hindu",
+      "source_type": "Newspaper Editorial",
+      "icon": "🇮🇳",
+      "category": "National Affairs",
+      "date": "2027-01-02",
+      "url": "https://www.thehindu.com/opinion/editorial/confront-the-bully-on-the-us-attack-on-cuba/article71880508.ece",
+      "reading_time": "1 min read",
+      "tone": "Balanced / Formal",
+      "crux": "A timid global response to the attack on Cuba will further embolden the U.",
+      "takeaways": [
+        "A timid global response to the attack on Cuba will further embolden the U.",
+        "Emphasizes vital strategic considerations regarding Confront the bully: On the U.S. attack on Cuba.",
+        "Emphasizes vital strategic considerations regarding Confront the bully: On the U.S. attack on Cuba."
+      ],
+      "dimensions": {
+        "economic": "Fiscal federalism considerations and public expenditure priorities necessary to support statutory mandates.",
+        "governance": "Checks and balances between executive action and legislative oversight, ensuring constitutional fidelity in Confront the bully.",
+        "social": "Protection of fundamental civil liberties, citizen-centric administrative delivery, and participatory democracy.",
+        "global": "Upholding international democratic norms, human rights treaties, and global governance rankings."
+      },
+      "way_forward": [
+        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
+        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
+        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
+      ],
+      "vocabulary": [
+        {
+          "word": "Conundrum",
+          "pos": "Noun",
+          "definition": "A confusing and difficult problem or dilemma",
+          "synonyms": [
+            "dilemma",
+            "puzzle",
+            "quandary"
+          ],
+          "antonyms": [
+            "solution",
+            "clarity"
+          ],
+          "example": "Policymakers must demonstrate conundrum interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Rigorous",
+          "pos": "Adjective",
+          "definition": "Extremely thorough, exhaustive, and exacting",
+          "synonyms": [
+            "meticulous",
+            "exacting",
+            "stringent"
+          ],
+          "antonyms": [
+            "lax",
+            "careless",
+            "superficial"
+          ],
+          "example": "Policymakers must demonstrate rigorous interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Exacerbate",
+          "pos": "Verb",
+          "definition": "To make a problem, bad situation, or negative feeling worse",
+          "synonyms": [
+            "aggravate",
+            "worsen",
+            "inflame"
+          ],
+          "antonyms": [
+            "alleviate",
+            "ameliorate"
+          ],
+          "example": "Policymakers must demonstrate exacerbate interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Confront the bully', what is the primary meaning of the term 'Conundrum'?",
+        "options": [
+          "A confusing and difficult problem or dilemma",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Conundrum' is defined as: A confusing and difficult problem or dilemma. Synonyms include dilemma, puzzle, quandary."
+      },
+      "practice_question": "Discuss the core constitutional, legal, and administrative dimensions highlighted in 'Confront the bully'. What institutional mechanisms are imperative to ensure democratic accountability?",
+      "relevance_tag": "GS Paper 2: Governance, Constitution & Public Policy",
+      "content": "This editorial analysis examines 'Confront the bully: On the U.S. attack on Cuba', published in The Hindu. The piece delves into key structural challenges and emerging trends within the National Affairs domain. Readers are advised to study the critical takeaways, 360-degree analytical dimensions, and vocabulary definitions highlighted in this digest to enrich analytical comprehension and essay writing skills."
+    },
+    {
+      "id": "livemint-from-data-to-meaning-in-the-ai-age",
+      "title": "From data to meaning in the AI age",
+      "source": "LiveMint",
+      "source_type": "Newspaper Editorial",
+      "icon": "📊",
+      "category": "Tech & AI Research",
+      "date": "2027-01-02",
+      "url": "https://www.livemint.com/opinion/data-meaning-ai-age-human-interpretation-important-harmful-narratives-11798109742485.html",
+      "reading_time": "1 min read",
+      "tone": "Economic / Analytical",
+      "crux": "Critical thinking was already compromised when ‘I read it on the internet’ entered common discourse some 30 years ago.",
+      "takeaways": [
+        "Critical thinking was already compromised when ‘I read it on the internet’ entered common discourse some 30 years ago.",
+        "Now we are subject to a more dangerously compelling rationale: “Claude told me.",
+        "Emphasizes vital strategic considerations regarding From data to meaning in the AI age."
+      ],
+      "dimensions": {
+        "economic": "Productivity multipliers, technological capital investments, intellectual property rights, and potential labor displacement.",
+        "governance": "Regulatory sandbox models, algorithmic accountability, data privacy laws, and ethical guardrails around From data to meaning in the AI age.",
+        "social": "Bridging digital divides, democratizing access to innovations, and safeguarding societal trust.",
+        "global": "Strategic tech diplomacy, international standards consensus, and mitigating cross-border cyber/algorithmic vulnerabilities."
+      },
+      "way_forward": [
+        "Establish agile, multi-stakeholder advisory bodies to regularly update regulatory codes as technology evolves.",
+        "Incentivize domestic R&D public-private partnerships while enforcing stringent data sovereignty and algorithmic safety.",
+        "Invest proactively in workforce reskilling programs to address technological transitions and mitigate societal frictions."
+      ],
+      "vocabulary": [
+        {
+          "word": "Mitigate",
+          "pos": "Verb",
+          "definition": "Make less severe, serious, or painful",
+          "synonyms": [
+            "alleviate",
+            "reduce",
+            "diminish"
+          ],
+          "antonyms": [
+            "aggravate",
+            "intensify"
+          ],
+          "example": "Policymakers must demonstrate mitigate interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Stagnation",
+          "pos": "Noun",
+          "definition": "Prolonged period of little or no growth or progress",
+          "synonyms": [
+            "slump",
+            "downturn",
+            "inactivity"
+          ],
+          "antonyms": [
+            "growth",
+            "boom",
+            "vitality"
+          ],
+          "example": "Policymakers must demonstrate stagnation interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Salient",
+          "pos": "Adjective",
+          "definition": "Most noticeable, prominent, or important",
+          "synonyms": [
+            "striking",
+            "notable",
+            "vital"
+          ],
+          "antonyms": [
+            "minor",
+            "inconsequential"
+          ],
+          "example": "Policymakers must demonstrate salient interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'From data to meaning in the AI age', what is the primary meaning of the term 'Mitigate'?",
+        "options": [
+          "Make less severe, serious, or painful",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Mitigate' is defined as: Make less severe, serious, or painful. Synonyms include alleviate, reduce, diminish."
+      },
+      "practice_question": "Critically assess how recent advancements in 'From data to meaning in the AI age' transform current computational paradigms. What technical, ethical, and societal challenges warrant proactive regulatory guardrails?",
+      "relevance_tag": "GS Paper 3: Science & Technology, AI Ethics",
+      "content": "Critical thinking was already compromised when ‘I read it on the internet’ entered common discourse some 30 years ago. Now we are subject to a more dangerously compelling rationale: “Claude told me.”&nbsp;"
+    },
+    {
+      "id": "livemint-mint-quick-edit-why-tactical-silence-is-the-right-response-to",
+      "title": "Mint Quick Edit | Why tactical silence is the right response to Trump's new job probe",
+      "source": "LiveMint",
+      "source_type": "Newspaper Editorial",
+      "icon": "📊",
+      "category": "Economy & Banking",
+      "date": "2027-01-01",
+      "url": "https://www.livemint.com/opinion/online-views/mint-quick-edit-why-tactical-silence-is-the-right-response-to-trumps-new-job-probe-11798792198548.html",
+      "reading_time": "1 min read",
+      "tone": "Economic / Analytical",
+      "crux": "India should avoid any impulsive reactions to US President Donald Trump's probe into job offshoring.",
+      "takeaways": [
+        "India should avoid any impulsive reactions to US President Donald Trump's probe into job offshoring.",
+        "New Delhi should bide its time and let firms like Microsoft, Google and Amazon do the talking for now.",
+        "Emphasizes vital strategic considerations regarding Mint Quick Edit | Why tactical silence is the right response to Trump's new job probe."
+      ],
+      "dimensions": {
+        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to Mint Quick Edit.",
+        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
+        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
+        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
+      },
+      "way_forward": [
+        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
+        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
+        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
+      ],
+      "vocabulary": [
+        {
+          "word": "Fiscal",
+          "pos": "Adjective",
+          "definition": "Relating to government revenue, taxes, and public spending",
+          "synonyms": [
+            "monetary",
+            "financial",
+            "budgetary"
+          ],
+          "antonyms": [],
+          "example": "Policymakers must demonstrate fiscal interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Mitigate",
+          "pos": "Verb",
+          "definition": "Make less severe, serious, or painful",
+          "synonyms": [
+            "alleviate",
+            "reduce",
+            "diminish"
+          ],
+          "antonyms": [
+            "aggravate",
+            "intensify"
+          ],
+          "example": "Policymakers must demonstrate mitigate interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Stagnation",
+          "pos": "Noun",
+          "definition": "Prolonged period of little or no growth or progress",
+          "synonyms": [
+            "slump",
+            "downturn",
+            "inactivity"
+          ],
+          "antonyms": [
+            "growth",
+            "boom",
+            "vitality"
+          ],
+          "example": "Policymakers must demonstrate stagnation interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'Mint Quick Edit', what is the primary meaning of the term 'Fiscal'?",
+        "options": [
+          "Relating to government revenue, taxes, and public spending",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Fiscal' is defined as: Relating to government revenue, taxes, and public spending. Synonyms include monetary, financial, budgetary."
+      },
+      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'Mint Quick Edit'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
+      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
+      "content": "India should avoid any impulsive reactions to US President Donald Trump's probe into job offshoring. New Delhi should bide its time and let firms like Microsoft, Google and Amazon do the talking for now. Here's why."
+    },
+    {
+      "id": "the-guardian-the-guardian-view-on-early-onset-cancer-a-medical-mystery",
+      "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
+      "source": "The Guardian",
+      "source_type": "Newspaper Editorial",
+      "icon": "🌍",
+      "category": "Global Affairs",
+      "date": "2027-01-01",
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
+      "reading_time": "2 min read",
+      "tone": "Progressive / Critical",
+      "crux": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+      "takeaways": [
+        "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+        "These findings have shaken up settled assumptions about the nature of cancer itself, and senior researchers have begun calling for an urgent research programme to tackle what they have named a “ tsunami of cancer ”.",
+        "But this approach is vulnerable to the streetlight effect: researchers may concentrate on familiar risk factors simply because these are the ones they know how to measure."
+      ],
+      "dimensions": {
+        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
+        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning The Guardian view on early-onset cancer.",
+        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
+        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
+      },
+      "way_forward": [
+        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
+        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
+        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
+      ],
+      "vocabulary": [
+        {
+          "word": "Scrutiny",
+          "pos": "Noun",
+          "definition": "Critical observation or thorough examination",
+          "synonyms": [
+            "inspection",
+            "examination",
+            "audit"
+          ],
+          "antonyms": [
+            "neglect",
+            "glance"
+          ],
+          "example": "Policymakers must demonstrate scrutiny interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Judicious",
+          "pos": "Adjective",
+          "definition": "Having, showing, or done with good judgment or sense",
+          "synonyms": [
+            "prudent",
+            "wise",
+            "discreet"
+          ],
+          "antonyms": [
+            "foolish",
+            "imprudent",
+            "rash"
+          ],
+          "example": "Policymakers must demonstrate judicious interventions in dealing with complex structural shifts."
+        },
+        {
+          "word": "Substantive",
+          "pos": "Adjective",
+          "definition": "Having a firm basis in reality; meaningful, considerable",
+          "synonyms": [
+            "significant",
+            "meaningful",
+            "tangible"
+          ],
+          "antonyms": [
+            "trivial",
+            "inconsequential"
+          ],
+          "example": "Policymakers must demonstrate substantive interventions in dealing with complex structural shifts."
+        }
+      ],
+      "quiz": {
+        "question": "In the context of the discussion on 'The Guardian view on early-onset cancer', what is the primary meaning of the term 'Scrutiny'?",
+        "options": [
+          "Critical observation or thorough examination",
+          "A state of total indifference or neglect",
+          "An informal verbal agreement without legal force",
+          "A short-term tactical concession"
+        ],
+        "answer": 0,
+        "explanation": "'Scrutiny' is defined as: Critical observation or thorough examination. Synonyms include inspection, examination, audit."
+      },
+      "practice_question": "In light of 'The Guardian view on early-onset cancer', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
+      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
+      "content": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at why some cancers are rising faster in younger adults and what governments can do to reverse this worrying trend It is one of the most baffling mysteries in modern medicine. Across the developed world there has been a worrying rise in so-called early-onset cancers – that is, cases affecting people below the age of 50. A recent report from the World Cancer Research Fund found that the rates of bowel, uterine and kidney cancers in under-50s in England had more than doubled between 2001 and 2023, rising faster than the rate in older people. Another study published this year found that rates of 11 cancers rose among younger adults in England between 2001 and 2019. International research suggests that some cancers, notably bowel cancer, are increasing disproportionately rapidly among younger adults. These findings have shaken up settled assumptions about the nature of cancer itself, and senior researchers have begun calling for an urgent research programme to tackle what they have named a “ tsunami of cancer ”. The fact that this is occurring in multiple cancers and multiple countries suggests that there are powerful and widespread underlying causes. But the rise in the young has only been a central question in cancer research since the early 2020s, as the scale of the problem became apparent. As a result, much of the most recent work is aimed at analysing existing data to confirm which cancers are rising and which age groups are most affected, and to try to link well‑known lifestyle factors or pollutants to the rise. This has produced many useful results. But this approach is vulnerable to the streetlight effect: researchers may concentrate on familiar risk factors simply because these are the ones they know how to measure. Continue reading..."
+    },
     {
       "id": "the-hindu-a-test-of-transparency-on-the-delimitation-commission",
       "title": "A test of transparency: on the Delimitation Commission",
@@ -88984,454 +89436,6 @@
       "practice_question": "In light of 'The Guardian view on welfare reform', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
       "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
       "content": "A speech by the leader of the opposition exemplifies much that is wrong with the way British politics conventionally talks about benefit claimants There is a big difference between expenditure that is rising and a rise that is “out of control”. The amount Britain spends on social security is in the former category. Too much political rhetoric around the subject assumes that it is in the latter one. The Office for Budget Responsibility forecasts the growth in welfare spending over the next five years at 0.2%-0.5% of gross domestic product, from £353bn this year to £431bn in 2032. That money might well be suboptimally deployed. There are rival demands on the state’s resources and a reasonable debate to be had about priorities at the Department for Work and Pensions. But that is not the tone of the debate routinely conducted in Westminster. Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here . Continue reading..."
-    },
-    {
-      "id": "the-guardian-the-guardian-view-on-maga-after-the-midterms-doubling-dow",
-      "title": "The Guardian view on Maga after the midterms: doubling down on Trumpism",
-      "source": "The Guardian",
-      "source_type": "Newspaper Editorial",
-      "icon": "🌍",
-      "category": "Global Affairs",
-      "date": "2026-11-11",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/11/the-guardian-view-on-maga-after-the-midterms-doubling-down-on-trumpism",
-      "reading_time": "1 min read",
-      "tone": "Progressive / Critical",
-      "crux": "Republicans know that the president’s folly and excesses cost them the elections.",
-      "takeaways": [
-        "Republicans know that the president’s folly and excesses cost them the elections.",
-        "He soon cast doubt on the elections’ legitimacy.",
-        "Ms Wiles executed the president’s decisions faithfully, but was seen as a somewhat calming if not restraining influence, which may help explain her departure."
-      ],
-      "dimensions": {
-        "economic": "Resource mobilization and equitable burden-sharing between public and private stakeholders.",
-        "governance": "Institutional reforms, policy predictability, and transparent coordination across federal machinery concerning The Guardian view on Maga after the midterms.",
-        "social": "Human development index impact, inclusivity, and sustainable intergenerational outcomes.",
-        "global": "Multilateral engagement, strategic autonomy, and compliance with rules-based international frameworks."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Consensus",
-          "pos": "Noun",
-          "definition": "A general agreement among a group of people",
-          "synonyms": [
-            "accord",
-            "harmony",
-            "unity"
-          ],
-          "antonyms": [
-            "discord",
-            "disagreement"
-          ],
-          "example": "Policymakers must demonstrate consensus interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Contentious",
-          "pos": "Adjective",
-          "definition": "Causing or likely to cause an argument; controversial",
-          "synonyms": [
-            "disputed",
-            "controversial",
-            "debated"
-          ],
-          "antonyms": [
-            "uncontroversial",
-            "peaceful"
-          ],
-          "example": "Policymakers must demonstrate contentious interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Fiscal",
-          "pos": "Adjective",
-          "definition": "Relating to government revenue, taxes, and public spending",
-          "synonyms": [
-            "monetary",
-            "financial",
-            "budgetary"
-          ],
-          "antonyms": [],
-          "example": "Policymakers must demonstrate fiscal interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'The Guardian view on Maga after the midterms', what is the primary meaning of the term 'Consensus'?",
-        "options": [
-          "A general agreement among a group of people",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Consensus' is defined as: A general agreement among a group of people. Synonyms include accord, harmony, unity."
-      },
-      "practice_question": "In light of 'The Guardian view on Maga after the midterms', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
-      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
-      "content": "Republicans know that the president’s folly and excesses cost them the elections. That doesn’t mean they’re ready to challenge him Shortly after polls closed last Tuesday, with the scale of the Republican trouncing in the midterms still becoming apparent, Donald Trump briefly adopted an oddly conciliatory tone. He declared that he was “absolutely” willing to accept the results, would look forward to working with Democrats and that deportation policies might have been “ too tough ”. It was never going to last. He soon cast doubt on the elections’ legitimacy. On Friday, he replaced his chief of staff, Susie Wiles, with her deputy, Stephen Miller – a white nationalist, or “stone-cold racist”, in the words of Hakeem Jeffries, likely to be the next House speaker. Ms Wiles executed the president’s decisions faithfully, but was seen as a somewhat calming if not restraining influence, which may help explain her departure. Continue reading..."
-    },
-    {
-      "id": "the-hindu-caste-and-class-on-obc-reservation",
-      "title": "Caste and class: On OBC reservation",
-      "source": "The Hindu",
-      "source_type": "Newspaper Editorial",
-      "icon": "🇮🇳",
-      "category": "National Affairs",
-      "date": "2026-11-11",
-      "url": "https://www.thehindu.com/opinion/editorial/caste-and-class-on-obc-reservation/article71686599.ece",
-      "reading_time": "1 min read",
-      "tone": "Balanced / Formal",
-      "crux": "Exclusion of creamy layer is essential, but must be done consistently.",
-      "takeaways": [
-        "Exclusion of creamy layer is essential, but must be done consistently.",
-        "Emphasizes vital strategic considerations regarding Caste and class: On OBC reservation.",
-        "Emphasizes vital strategic considerations regarding Caste and class: On OBC reservation."
-      ],
-      "dimensions": {
-        "economic": "Fiscal federalism considerations and public expenditure priorities necessary to support statutory mandates.",
-        "governance": "Checks and balances between executive action and legislative oversight, ensuring constitutional fidelity in Caste and class.",
-        "social": "Protection of fundamental civil liberties, citizen-centric administrative delivery, and participatory democracy.",
-        "global": "Upholding international democratic norms, human rights treaties, and global governance rankings."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Equitable",
-          "pos": "Adjective",
-          "definition": "Fair, impartial, and just to all parties",
-          "synonyms": [
-            "fair",
-            "just",
-            "unbiased"
-          ],
-          "antonyms": [
-            "unfair",
-            "inequitable",
-            "biased"
-          ],
-          "example": "Policymakers must demonstrate equitable interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Ostensible",
-          "pos": "Adjective",
-          "definition": "Stated or appearing to be true, but not necessarily so",
-          "synonyms": [
-            "apparent",
-            "superficial",
-            "professed"
-          ],
-          "antonyms": [
-            "genuine",
-            "actual"
-          ],
-          "example": "Policymakers must demonstrate ostensible interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Tenuous",
-          "pos": "Adjective",
-          "definition": "Very weak or slight; insubstantial",
-          "synonyms": [
-            "flimsy",
-            "fragile",
-            "shaky"
-          ],
-          "antonyms": [
-            "strong",
-            "robust",
-            "firm"
-          ],
-          "example": "Policymakers must demonstrate tenuous interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Caste and class', what is the primary meaning of the term 'Equitable'?",
-        "options": [
-          "Fair, impartial, and just to all parties",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Equitable' is defined as: Fair, impartial, and just to all parties. Synonyms include fair, just, unbiased."
-      },
-      "practice_question": "Discuss the core constitutional, legal, and administrative dimensions highlighted in 'Caste and class'. What institutional mechanisms are imperative to ensure democratic accountability?",
-      "relevance_tag": "GS Paper 2: Governance, Constitution & Public Policy",
-      "content": "This editorial analysis examines 'Caste and class: On OBC reservation', published in The Hindu. The piece delves into key structural challenges and emerging trends within the National Affairs domain. Readers are advised to study the critical takeaways, 360-degree analytical dimensions, and vocabulary definitions highlighted in this digest to enrich analytical comprehension and essay writing skills."
-    },
-    {
-      "id": "the-hindu-without-any-rationale-on-the-disbanding-of-the-justice-kuria",
-      "title": "Without any rationale: On the disbanding of the Justice Kurian Joseph Committee",
-      "source": "The Hindu",
-      "source_type": "Newspaper Editorial",
-      "icon": "🇮🇳",
-      "category": "Polity & Governance",
-      "date": "2026-11-11",
-      "url": "https://www.thehindu.com/opinion/editorial/without-any-rationale-on-the-disbanding-of-the-justice-kurian-joseph-committee/article71686725.ece",
-      "reading_time": "1 min read",
-      "tone": "Balanced / Formal",
-      "crux": "India’s federal structure could have benefited from the Kurian Committee.",
-      "takeaways": [
-        "India’s federal structure could have benefited from the Kurian Committee.",
-        "Emphasizes vital strategic considerations regarding Without any rationale: On the disbanding of the Justice Kurian Joseph Committee.",
-        "Emphasizes vital strategic considerations regarding Without any rationale: On the disbanding of the Justice Kurian Joseph Committee."
-      ],
-      "dimensions": {
-        "economic": "Fiscal federalism considerations and public expenditure priorities necessary to support statutory mandates.",
-        "governance": "Checks and balances between executive action and legislative oversight, ensuring constitutional fidelity in Without any rationale.",
-        "social": "Protection of fundamental civil liberties, citizen-centric administrative delivery, and participatory democracy.",
-        "global": "Upholding international democratic norms, human rights treaties, and global governance rankings."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Hegemony",
-          "pos": "Noun",
-          "definition": "Leadership or dominance, especially by one state or group over others",
-          "synonyms": [
-            "dominance",
-            "supremacy",
-            "ascendancy"
-          ],
-          "antonyms": [
-            "subordination",
-            "equality"
-          ],
-          "example": "Policymakers must demonstrate hegemony interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Imperative",
-          "pos": "Adjective / Noun",
-          "definition": "Of vital importance; crucial or an essential priority",
-          "synonyms": [
-            "vital",
-            "essential",
-            "crucial"
-          ],
-          "antonyms": [
-            "optional",
-            "negligible"
-          ],
-          "example": "Policymakers must demonstrate imperative interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Complacency",
-          "pos": "Noun",
-          "definition": "A feeling of smug or uncritical self-satisfaction with current conditions",
-          "synonyms": [
-            "smugness",
-            "self-satisfaction",
-            "inertia"
-          ],
-          "antonyms": [
-            "vigilance",
-            "alertness"
-          ],
-          "example": "Policymakers must demonstrate complacency interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Without any rationale', what is the primary meaning of the term 'Hegemony'?",
-        "options": [
-          "Leadership or dominance, especially by one state or group over others",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Hegemony' is defined as: Leadership or dominance, especially by one state or group over others. Synonyms include dominance, supremacy, ascendancy."
-      },
-      "practice_question": "In light of 'Without any rationale', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
-      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
-      "content": "This editorial analysis examines 'Without any rationale: On the disbanding of the Justice Kurian Joseph Committee', published in The Hindu. The piece delves into key structural challenges and emerging trends within the Polity & Governance domain. Readers are advised to study the critical takeaways, 360-degree analytical dimensions, and vocabulary definitions highlighted in this digest to enrich analytical comprehension and essay writing skills."
-    },
-    {
-      "id": "livemint-why-artificial-intelligence-could-be-the-last-blow-to-higher",
-      "title": "Why artificial intelligence could be the last blow to higher education in India",
-      "source": "LiveMint",
-      "source_type": "Newspaper Editorial",
-      "icon": "📊",
-      "category": "Economy & Banking",
-      "date": "2026-11-11",
-      "url": "https://www.livemint.com/opinion/online-views/why-artificial-intelligence-could-be-the-last-blow-to-higher-education-in-india-11794311281838.html",
-      "reading_time": "1 min read",
-      "tone": "Economic / Analytical",
-      "crux": "The country's higher education is in worse shape than its school education.",
-      "takeaways": [
-        "The country's higher education is in worse shape than its school education.",
-        "To make matters worse, artificial intelligence is eliminating human learning in colleges, which are already failing amid teacher-student as well as policy neglect.",
-        "Emphasizes vital strategic considerations regarding Why artificial intelligence could be the last blow to higher education in India."
-      ],
-      "dimensions": {
-        "economic": "Examines macroeconomic stability, fiscal consolidation, inflationary pressures, and monetary policy transmission related to Why artificial intelligence could be the last blow to higher education in India.",
-        "governance": "Requires institutional agility from financial regulators (RBI, SEBI) and transparent corporate governance frameworks.",
-        "social": "Direct bearing on purchasing power, livelihood security, and financial inclusion for underserved demographics.",
-        "global": "Influenced by global supply chains, cross-border capital flows, currency volatility, and commodity benchmarks."
-      },
-      "way_forward": [
-        "Institutionalize countercyclical fiscal measures and maintain prudent liquidity buffers to safeguard against external market volatility.",
-        "Accelerate structural reforms aimed at enhancing formal credit access and lowering the cost of doing business.",
-        "Strengthen inter-regulatory coordination to ensure early detection of stressed assets and foster financial innovation."
-      ],
-      "vocabulary": [
-        {
-          "word": "Equitable",
-          "pos": "Adjective",
-          "definition": "Fair, impartial, and just to all parties",
-          "synonyms": [
-            "fair",
-            "just",
-            "unbiased"
-          ],
-          "antonyms": [
-            "unfair",
-            "inequitable",
-            "biased"
-          ],
-          "example": "Policymakers must demonstrate equitable interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Ostensible",
-          "pos": "Adjective",
-          "definition": "Stated or appearing to be true, but not necessarily so",
-          "synonyms": [
-            "apparent",
-            "superficial",
-            "professed"
-          ],
-          "antonyms": [
-            "genuine",
-            "actual"
-          ],
-          "example": "Policymakers must demonstrate ostensible interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Tenuous",
-          "pos": "Adjective",
-          "definition": "Very weak or slight; insubstantial",
-          "synonyms": [
-            "flimsy",
-            "fragile",
-            "shaky"
-          ],
-          "antonyms": [
-            "strong",
-            "robust",
-            "firm"
-          ],
-          "example": "Policymakers must demonstrate tenuous interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'Why artificial intelligence could be the last blow to higher education in India', what is the primary meaning of the term 'Equitable'?",
-        "options": [
-          "Fair, impartial, and just to all parties",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Equitable' is defined as: Fair, impartial, and just to all parties. Synonyms include fair, just, unbiased."
-      },
-      "practice_question": "Analyze the macroeconomic and fiscal implications discussed in 'Why artificial intelligence could be the last blow to higher education in India'. Suggest practical policy interventions to foster inclusive and sustainable economic growth.",
-      "relevance_tag": "GS Paper 3: Indian Economy & Macroeconomic Stability",
-      "content": "The country's higher education is in worse shape than its school education. To make matters worse, artificial intelligence is eliminating human learning in colleges, which are already failing amid teacher-student as well as policy neglect."
-    },
-    {
-      "id": "livemint-the-story-of-the-us-midterm-elections-can-be-told-using-a-sin",
-      "title": "The story of the US midterm elections can be told using a single letter",
-      "source": "LiveMint",
-      "source_type": "Newspaper Editorial",
-      "icon": "📊",
-      "category": "Polity & Governance",
-      "date": "2026-11-11",
-      "url": "https://www.livemint.com/opinion/online-views/the-story-of-the-us-midterm-elections-can-be-told-using-a-single-letter-11794311178965.html",
-      "reading_time": "1 min read",
-      "tone": "Economic / Analytical",
-      "crux": "There’s been a veritable explosion of ‘r’ words to describe the ‘rout’ of the Republicans in the election.",
-      "takeaways": [
-        "There’s been a veritable explosion of ‘r’ words to describe the ‘rout’ of the Republicans in the election.",
-        "' A ‘restoration’ of trust in the political system can lead to a ‘renewal’ in the country.",
-        "Without that, there may be no ‘redemption’."
-      ],
-      "dimensions": {
-        "economic": "Fiscal federalism considerations and public expenditure priorities necessary to support statutory mandates.",
-        "governance": "Checks and balances between executive action and legislative oversight, ensuring constitutional fidelity in The story of the US midterm elections can be told using a single letter.",
-        "social": "Protection of fundamental civil liberties, citizen-centric administrative delivery, and participatory democracy.",
-        "global": "Upholding international democratic norms, human rights treaties, and global governance rankings."
-      },
-      "way_forward": [
-        "Adopt an evidence-based consultative process with civil society and sub-national authorities prior to policy rollouts.",
-        "Deploy digital monitoring and transparent audit mechanisms to eliminate administrative leakages and bolster accountability.",
-        "Balance short-term crisis mitigation with long-term institutional capacity building to ensure lasting systemic resilience."
-      ],
-      "vocabulary": [
-        {
-          "word": "Unprecedented",
-          "pos": "Adjective",
-          "definition": "Never done or known before",
-          "synonyms": [
-            "unparalleled",
-            "novel",
-            "groundbreaking"
-          ],
-          "antonyms": [
-            "common",
-            "customary"
-          ],
-          "example": "Policymakers must demonstrate unprecedented interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Calamitous",
-          "pos": "Adjective",
-          "definition": "Catastrophic or disastrous",
-          "synonyms": [
-            "disastrous",
-            "ruinous",
-            "dire"
-          ],
-          "antonyms": [
-            "beneficial",
-            "advantageous"
-          ],
-          "example": "Policymakers must demonstrate calamitous interventions in dealing with complex structural shifts."
-        },
-        {
-          "word": "Benchmark",
-          "pos": "Noun / Verb",
-          "definition": "A standard or point of reference against which things may be compared",
-          "synonyms": [
-            "standard",
-            "criterion",
-            "gauge"
-          ],
-          "antonyms": [],
-          "example": "Policymakers must demonstrate benchmark interventions in dealing with complex structural shifts."
-        }
-      ],
-      "quiz": {
-        "question": "In the context of the discussion on 'The story of the US midterm elections can be told using a single letter', what is the primary meaning of the term 'Unprecedented'?",
-        "options": [
-          "Never done or known before",
-          "A state of total indifference or neglect",
-          "An informal verbal agreement without legal force",
-          "A short-term tactical concession"
-        ],
-        "answer": 0,
-        "explanation": "'Unprecedented' is defined as: Never done or known before. Synonyms include unparalleled, novel, groundbreaking."
-      },
-      "practice_question": "In light of 'The story of the US midterm elections can be told using a single letter', evaluate the shifting geopolitical equilibrium. How should modern democracies balance strategic autonomy with multilateral commitments?",
-      "relevance_tag": "GS Paper 2: International Relations & Geopolitics",
-      "content": "There’s been a veritable explosion of ‘r’ words to describe the ‘rout’ of the Republicans in the election. Only time will tell if America will be able to ‘recalibrate.' A ‘restoration’ of trust in the political system can lead to a ‘renewal’ in the country. Without that, there may be no ‘redemption’"
     }
   ]
 }
